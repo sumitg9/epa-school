@@ -1,0 +1,3804 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enlighten Pramartis Academy (EPA) | Nursery &amp; Play School — Home Mockup</title>
+  <meta name="description" content="Enlighten Pramartis Academy (EPA) — Nurturing joyful, curious, and confident young learners since 2012. Playgroup, Nursery, Junior KG & Senior KG." />
+
+  <!-- Google Fonts: Archivo (variable width for Brusha hero headline), Figtree (hero sans), Fredoka & Nunito Sans (body/sections) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..900&family=Figtree:wght@400;500;600;700&family=Fredoka:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS Play CDN (zero build step for plain HTML client review) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            epa: {
+              indigo: '#23296B',
+              royal: '#2F3894',
+              deep: '#191D4D',
+              sky: '#0099DC',
+              skyLight: '#E6F6FD',
+              orange: '#F15A24',
+              orangeLight: '#FFF0E9',
+              sun: '#FDB913',
+              sunLight: '#FFF8DF',
+              coral: '#E53E72',
+              coralLight: '#FFF0F5',
+              green: '#1FA363',
+              greenLight: '#E8F8F0',
+              cream: '#FFFBF5',
+              ink: '#1F2442',
+              muted: '#59607E'
+            },
+            lm: {
+              card: '#f8f6f1',
+              ink: '#121212',
+              body: '#4a4a48',
+              primary: '#d24b3e',
+              deep: '#b93f33'
+            }
+          },
+          fontFamily: {
+            display: ['Fredoka', 'system-ui', 'sans-serif'],
+            sans: ['Nunito Sans', 'system-ui', 'sans-serif'],
+            heroDisplay: ['Archivo', 'Arial Black', 'system-ui', 'sans-serif'],
+            heroSans: ['Figtree', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 14px 40px -12px rgba(35, 41, 107, 0.14)',
+            card: '0 10px 30px -10px rgba(35, 41, 107, 0.10)',
+            float: '0 18px 36px -12px rgba(35, 41, 107, 0.20)',
+            glowOrange: '0 12px 26px -8px rgba(241, 90, 36, 0.45)',
+            glowIndigo: '0 12px 26px -8px rgba(35, 41, 107, 0.40)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ============================================================
+       Design System Utilities & Accessible Modern Web Patterns
+       Inspired by EPA crest palette & joyful reference energy
+       ============================================================ */
+    :root {
+      color-scheme: light;
+    }
+
+    body {
+      font-family: 'Nunito Sans', system-ui, sans-serif;
+      background-color: #FFFBF5;
+      color: #1F2442;
+      overflow-x: clip;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Fredoka', system-ui, sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    /* High-contrast accessible focus ring */
+    :where(a:any-link, button, input, select, textarea):focus-visible {
+      outline: 3px solid #F15A24;
+      outline-offset: 3px;
+    }
+
+    /* Visually hidden utility (keeps skip links & live regions accessible) */
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    /* Skip link reveal */
+    .skip-link:focus-visible {
+      position: fixed;
+      inset-block-start: 1rem;
+      inset-inline-start: 1rem;
+      z-index: 100;
+      padding: 0.75rem 1.25rem;
+      border-radius: 9999px;
+      background: #23296B;
+      color: #FFFFFF;
+      font-weight: 700;
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Soft playful dot-grid pattern */
+    .bg-dots-soft {
+      background-image: radial-gradient(rgba(35, 41, 107, 0.08) 1.5px, transparent 1.5px);
+      background-size: 24px 24px;
+    }
+
+    .bg-dots-light {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1.5px, transparent 1.5px);
+      background-size: 26px 26px;
+    }
+
+    /* ============================================================
+       BRUSHA-INSPIRED ILLUSTRATED PAPER-CUT HERO
+       ============================================================ */
+    .lm-card {
+      --color-lm-card: #f8f6f1;
+      --color-lm-ink: #121212;
+      --color-lm-body: #4a4a48;
+      --color-lm-primary: #d24b3e;
+      --color-lm-primary-deep: #b93f33;
+      --font-lm-display: 'Archivo', 'Arial Black', ui-sans-serif, system-ui, sans-serif;
+      --font-lm-sans: 'Figtree', ui-sans-serif, system-ui, sans-serif;
+
+      background-color: var(--color-lm-card);
+      color: var(--color-lm-ink);
+      font-family: var(--font-lm-sans);
+      container-type: inline-size;
+      --u: 1cqw;
+      min-height: 100svh;
+    }
+
+    @media (min-width: 1024px) {
+      .lm-card {
+        --u: min(1cqw, 1.5625svh);
+        height: 100svh;
+      }
+    }
+
+    /* Tactile paper grain overlay over the cream canvas & meadow artwork */
+    .lm-grain::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.3 0 0 0 0 0.25 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      mix-blend-mode: multiply;
+      opacity: 0.2;
+    }
+
+    .lm-pad-x {
+      padding-left: max(20px, calc(2.5 * var(--u)));
+      padding-right: max(20px, calc(2.25 * var(--u)));
+    }
+
+    .lm-copy {
+      padding-bottom: 28px;
+      pointer-events: none;
+    }
+
+    .lm-copy h1,
+    .lm-copy p,
+    .lm-copy a {
+      pointer-events: auto;
+    }
+
+    .lm-headline {
+      font-family: var(--font-lm-display);
+      font-weight: 800;
+      font-stretch: 107%;
+      font-size: calc(12.2cqw - 1px);
+      line-height: 0.92;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      color: var(--color-lm-ink);
+    }
+
+    .lm-description {
+      font-family: var(--font-lm-sans);
+      font-size: 16px;
+      line-height: 1.4;
+      color: var(--color-lm-body);
+    }
+
+    /* One-shot entrance animation (immediate, snappy ~1.1s for client preview) */
+    .lm-enter {
+      animation: lm-enter var(--lm-dur, 0.72s) cubic-bezier(0.22, 1, 0.36, 1) var(--lm-delay, 0s) backwards;
+    }
+
+    @keyframes lm-enter {
+      from {
+        opacity: 0;
+        translate: 0 var(--lm-y, 18px);
+        scale: var(--lm-s, 1);
+      }
+    }
+
+    /* Coral draw-on line stroke accent under EPA logo */
+    .lm-logo-stroke {
+      stroke-dasharray: 260;
+      stroke-dashoffset: 260;
+      animation: lm-draw-line 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards;
+    }
+
+    @keyframes lm-draw-line {
+      to { stroke-dashoffset: 0; }
+    }
+
+    /* Nav link animated underline */
+    .lm-nav-link {
+      position: relative;
+      display: inline-block;
+      padding-block: 4px;
+      color: var(--color-lm-ink);
+      transition: color 0.25s ease;
+    }
+
+    .lm-nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background: currentColor;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .lm-nav-link:hover,
+    .lm-nav-link:focus-visible {
+      color: var(--color-lm-primary);
+    }
+
+    .lm-nav-link:hover::after,
+    .lm-nav-link:focus-visible::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* Coral CTA pill + rotating arrow (→ to ↗ on hover) */
+    .lm-cta-btn {
+      background-color: var(--color-lm-primary);
+      color: #ffffff;
+      transition:
+        background-color 0.25s ease,
+        transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.3s ease;
+    }
+
+    .lm-cta-btn:active {
+      transform: scale(0.97);
+    }
+
+    .lm-cta-arrow {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .lm-cta-btn:focus-visible .lm-cta-arrow,
+    .lm-cta-btn:hover .lm-cta-arrow {
+      transform: translateX(2px) rotate(-45deg);
+    }
+
+    @media (hover: hover) {
+      .lm-cta-btn:hover {
+        background-color: var(--color-lm-primary-deep);
+        transform: translateY(-1px);
+        box-shadow: 0 12px 26px -12px rgb(210 75 62 / 0.65);
+      }
+      .lm-cta-btn:hover:active {
+        transform: translateY(0) scale(0.97);
+      }
+    }
+
+    /* Responsive Meadow Illustration Container */
+    .lm-illustration {
+      position: relative;
+      width: 240%;
+      margin-left: -64%;
+      margin-top: auto;
+      aspect-ratio: 1424 / 457;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    @media (min-width: 480px) {
+      .lm-illustration {
+        width: 190%;
+        margin-left: -40%;
+      }
+    }
+
+    @media (min-width: 640px) {
+      .lm-illustration {
+        width: 165%;
+        margin-left: -28%;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .lm-headline {
+        font-size: calc(8.4 * var(--u) - 1px);
+        line-height: 0.9;
+      }
+
+      .lm-description {
+        font-size: clamp(15px, calc(1.32 * var(--u)), 21px);
+        line-height: 1.3;
+      }
+
+      .lm-copy {
+        padding-left: calc(2 * var(--u));
+        padding-bottom: calc(28 * var(--u));
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .lm-illustration {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        margin: 0;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .lm-illustration {
+        left: 50%;
+        width: calc(100 * var(--u));
+        translate: -50% 0;
+      }
+    }
+
+    @media (min-width: 768px) and (orientation: portrait) {
+      .lm-headline {
+        font-size: calc(9.6 * var(--u) - 1px);
+      }
+      .lm-copy {
+        padding-bottom: calc(36 * var(--u));
+      }
+      .lm-illustration {
+        left: -30%;
+        width: 175%;
+        translate: none;
+      }
+    }
+
+    .lm-piece {
+      filter: url(#lumora-paper);
+    }
+
+    .lm-piece.lm-piece-wide {
+      filter: url(#lumora-paper-wide);
+    }
+
+    .lm-touchable svg * {
+      pointer-events: visiblePainted;
+    }
+
+    /* Taped EPA photo frame on the centre stone (with Brusha-style hover photo swap) */
+    .lm-photo-card {
+      pointer-events: auto;
+      transform: rotate(-1.5deg);
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease;
+    }
+
+    .lm-photo-card:hover {
+      transform: rotate(0.5deg) translateY(-4px) scale(1.02);
+      box-shadow: 0 22px 44px -16px rgba(18, 18, 18, 0.36);
+    }
+
+    .lm-photo-card .lm-photo-hover {
+      opacity: 0;
+      transition: opacity 0.55s ease-out;
+    }
+
+    .lm-photo-card:hover .lm-photo-hover,
+    .lm-photo-card:focus-visible .lm-photo-hover {
+      opacity: 1;
+    }
+
+    /* Idle Meadow Animations (compositor-friendly CSS transforms) */
+    @keyframes lm-sway {
+      0%, 100% { transform: rotate(var(--sway-a, -3deg)); }
+      50% { transform: rotate(var(--sway-b, 3deg)); }
+    }
+
+    @keyframes lm-wave-left {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-80px); }
+    }
+
+    @keyframes lm-wave-right {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(80px); }
+    }
+
+    @keyframes lm-float-y {
+      0%, 100% { transform: translateY(-4px); }
+      50% { transform: translateY(4px); }
+    }
+
+    @keyframes lm-wing-flap {
+      0%, 100% { transform: rotate(24deg); }
+      50% { transform: rotate(-18deg); }
+    }
+
+    @keyframes lm-tail-flutter {
+      0%, 100% { transform: rotate(-3deg); }
+      50% { transform: rotate(3deg); }
+    }
+
+    @keyframes lm-spin-slow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes lm-blink {
+      0%, 32%, 60%, 100% { transform: scaleY(1); }
+      14%, 74% { transform: scaleY(0.06); }
+    }
+
+    @keyframes lm-leaf-brush {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(6deg); }
+      55% { transform: rotate(-5deg); }
+      80% { transform: rotate(2deg); }
+    }
+
+    @keyframes lm-bird-bob {
+      0%, 100% { transform: translateY(0); }
+      30% { transform: translateY(-12px); }
+      60% { transform: translateY(3px); }
+      82% { transform: translateY(-5px); }
+    }
+
+    .lm-sway {
+      transform-box: fill-box;
+      transform-origin: 50% 100%;
+      animation: lm-sway var(--sway-dur, 3.2s) ease-in-out var(--sway-delay, 0s) infinite;
+    }
+
+    .lm-wave-a {
+      animation: lm-wave-left var(--wave-dur, 6s) linear infinite;
+    }
+
+    .lm-wave-b {
+      animation: lm-wave-right var(--wave-dur, 7.5s) linear infinite;
+    }
+
+    .lm-star-float {
+      animation: lm-float-y 5.2s ease-in-out infinite;
+    }
+
+    .lm-bird-flight {
+      animation: lm-float-y 5.2s ease-in-out infinite;
+    }
+
+    .lm-bird-wing {
+      transform-box: fill-box;
+      transform-origin: 9% 90%;
+      animation: lm-wing-flap 2.6s ease-in-out infinite;
+    }
+
+    .lm-bird-tail {
+      transform-box: fill-box;
+      transform-origin: 0% 12%;
+      animation: lm-tail-flutter 1.8s ease-in-out infinite;
+    }
+
+    .lm-sun-rays {
+      transform-box: view-box;
+      transform-origin: 118px 96px;
+      animation: lm-spin-slow 60s linear infinite;
+    }
+
+    /* Hover micro-reactions */
+    .lm-leaf-hover {
+      transform-box: fill-box;
+      transform-origin: 50% 100%;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .lm-leaf-hover:hover {
+      animation: lm-leaf-brush 1.1s ease-in-out;
+    }
+
+    .lm-bloom-hover {
+      transform-box: fill-box;
+      transform-origin: 50% 60%;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .lm-bloom-hover:hover {
+      transform: scale(1.12);
+    }
+
+    .lm-sun-hover {
+      transform-box: view-box;
+      transform-origin: 118px 96px;
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .lm-sun-hover:hover {
+      transform: scale(1.1);
+    }
+
+    .lm-eye-open {
+      transform-box: view-box;
+      transform-origin: 104px 114px;
+    }
+    .lm-eye-card-group:hover .lm-eye-open {
+      animation: lm-blink 0.8s ease-in-out;
+    }
+
+    .lm-bird-group:hover {
+      animation: lm-bird-bob 1.2s ease-in-out;
+    }
+
+    /* Pause idle meadow loops when scrolled off-screen or tab hidden */
+    .lm-illustration.is-paused *,
+    .lm-illustration.is-paused {
+      animation-play-state: paused !important;
+    }
+
+    /* ============================================================
+       ARCH PROGRAMS SHOWCASE (Adapted from team-showcase.tsx)
+       ============================================================ */
+    .arch-card {
+      transition:
+        transform 0.48s cubic-bezier(0.34, 1.56, 0.64, 1),
+        box-shadow 0.35s ease,
+        opacity 0.55s ease;
+    }
+
+    .arch-row.reveal .arch-card {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+
+    .arch-row.reveal.is-visible .arch-card {
+      opacity: 1;
+      transform: translateY(0);
+      transition-delay: var(--arch-delay, 0s);
+    }
+
+    .arch-row.reveal.is-visible .arch-card:hover {
+      transform: translateY(-6px) scale(1.02);
+      z-index: 40 !important;
+      box-shadow: 0 18px 34px -12px var(--arch-shadow, rgba(18, 18, 18, 0.30));
+      transition-delay: 0s;
+    }
+
+    .arch-row.reveal.is-visible .arch-card:focus-visible {
+      transform: translateY(-6px) scale(1.02);
+      z-index: 40 !important;
+      outline: none;
+      box-shadow:
+        0 18px 34px -12px var(--arch-shadow, rgba(18, 18, 18, 0.35)),
+        0 0 0 3px var(--arch-ring, #121212);
+      transition-delay: 0s;
+    }
+
+    @media (min-width: 1024px) {
+      .arch-row.reveal.is-visible .arch-card:hover {
+        transform: translateY(-12px) scale(1.05);
+        box-shadow: 0 24px 44px -14px var(--arch-shadow, rgba(18, 18, 18, 0.30));
+      }
+
+      .arch-row.reveal.is-visible .arch-card:focus-visible {
+        transform: translateY(-12px) scale(1.05);
+        box-shadow:
+          0 24px 44px -14px var(--arch-shadow, rgba(18, 18, 18, 0.35)),
+          0 0 0 3px var(--arch-ring, #121212);
+      }
+    }
+
+    .arch-card[aria-pressed="true"] {
+      box-shadow:
+        0 18px 36px -14px var(--arch-shadow, rgba(18, 18, 18, 0.32)),
+        0 0 0 3px var(--arch-ring, #121212);
+      z-index: 35 !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .arch-card {
+        transition: none !important;
+      }
+      .arch-row.reveal .arch-card {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    /* Scroll reveal for sections below the hero */
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal {
+        opacity: 0;
+        transform: translateY(18px);
+        transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .lm-enter,
+      .lm-logo-stroke,
+      .lm-sway,
+      .lm-wave-a,
+      .lm-wave-b,
+      .lm-star-float,
+      .lm-bird-flight,
+      .lm-bird-wing,
+      .lm-bird-tail,
+      .lm-sun-rays {
+        animation: none !important;
+      }
+      .lm-cta-btn,
+      .lm-cta-arrow,
+      .lm-nav-link::after,
+      .lm-photo-card {
+        transition: none !important;
+      }
+    }
+
+    /* ============================================================
+       Responsive Single-Tree Navigation (Popover when narrow, Inline when wide)
+       ============================================================ */
+    .site-header .header-inner > * {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    .site-header.is-measuring * {
+      transition: none !important;
+    }
+
+    .site-header .menu-button {
+      anchor-name: --menu-button;
+    }
+
+    .site-header .site-menu {
+      position: fixed;
+      inset: auto;
+      inset-block-start: 4.75rem;
+      inset-block-start: anchor(--menu-button bottom);
+      inset-inline-end: 1.25rem;
+      inline-size: min(82dvw, 18rem);
+      max-inline-size: calc(100dvw - 2rem);
+      block-size: fit-content;
+      max-block-size: calc(100dvh - 6.5rem);
+      margin-block-start: 0.5rem;
+      overflow: auto;
+      padding: 0.75rem;
+      border-radius: 1.25rem;
+      border: 1px solid rgba(18, 18, 18, 0.10);
+      background: #f8f6f1;
+      box-shadow: 0 20px 44px -16px rgba(18, 18, 18, 0.30);
+      z-index: 50;
+    }
+
+    @supports not selector(:popover-open) {
+      [popover]:not(.\:popover-open) {
+        display: none;
+      }
+    }
+
+    .site-header:not(.is-wide) .site-menu:not(:is(:popover-open, .\:popover-open)) {
+      display: none;
+    }
+
+    .site-header:not(.is-wide) .site-menu:is(:popover-open, .\:popover-open) {
+      display: grid;
+      gap: 0.25rem;
+    }
+
+    .site-header.is-wide .menu-button {
+      display: none;
+    }
+
+    .site-header.is-wide .site-menu {
+      position: static;
+      display: flex;
+      align-items: center;
+      gap: max(20px, calc(2.4 * var(--u, 1vw)));
+      inline-size: auto;
+      max-inline-size: none;
+      block-size: auto;
+      max-block-size: none;
+      overflow: visible;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      box-shadow: none;
+    }
+
+    .site-header.is-wide .site-menu::backdrop {
+      display: none;
+    }
+
+    /* ============================================================
+       Native <dialog> Lightbox & Scroll Containment
+       ============================================================ */
+    dialog:modal {
+      overscroll-behavior: contain;
+    }
+
+    dialog::backdrop {
+      background-color: rgba(25, 29, 77, 0.82);
+      backdrop-filter: blur(6px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+
+    dialog[open].lightbox-dialog {
+      display: grid;
+    }
+
+    /* ============================================================
+       After-Interaction Form Validation (:user-invalid / :user-valid)
+       ============================================================ */
+    .form-error {
+      display: none;
+      color: #B42318;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-top: 0.35rem;
+    }
+
+    .form-control:is(:user-invalid, .user-invalid-fallback) {
+      border-color: #D92D20 !important;
+      background-color: #FEF3F2 !important;
+    }
+
+    .form-control:is(:user-invalid, .user-invalid-fallback) + .form-error {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .form-control:is(:user-valid, .user-valid-fallback) {
+      border-color: #1FA363 !important;
+    }
+
+    /* Subtle forced-colors safety */
+    @media (forced-colors: active) {
+      .nav-link[aria-current="page"] {
+        outline: 2px solid ButtonText;
+      }
+    }
+
+    /* ============================================================
+       HANGING POLAROID LINE CAROUSEL (Adapted from polaroid-line-carousel.tsx)
+       ============================================================ */
+    .pl-root {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      background: var(--pl-bg, #efece6);
+      color: var(--pl-ink, #161513);
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: pan-y;
+      outline: none;
+      cursor: grab;
+    }
+    .pl-root[data-drag="1"] { cursor: grabbing; }
+    .pl-root:focus-visible { box-shadow: inset 0 0 0 2px var(--pl-ink); }
+    .pl-string {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: visible;
+    }
+    .pl-card {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: var(--pl-cw, 290px);
+      transform-origin: 50% 0;
+      will-change: transform;
+      cursor: inherit;
+    }
+    .pl-print {
+      margin-top: 10px;
+      background: #fbfaf7;
+      padding: 10px 10px 0;
+      border-radius: 2px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12), 0 18px 30px -16px rgba(0, 0, 0, 0.38);
+      transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.5s ease;
+    }
+    .pl-card[data-on="0"] .pl-print {
+      transform: scale(0.9);
+      filter: saturate(0.75) brightness(0.96);
+    }
+    .pl-shot {
+      position: relative;
+      aspect-ratio: 1;
+      overflow: hidden;
+      background: #d9d5cc;
+    }
+    .pl-shot img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      pointer-events: none;
+    }
+    .pl-note {
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 8px;
+      font: italic 500 15px/1.15 ui-serif, Georgia, 'Times New Roman', serif;
+      color: #3b3833;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .pl-peg {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      width: 11px;
+      height: 27px;
+      margin-left: -5.5px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, #c9a67a, #e3c9a1 45%, #b8915f);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+    }
+    .pl-peg::after {
+      content: '';
+      position: absolute;
+      left: 4.5px;
+      top: 9px;
+      width: 2px;
+      height: 7px;
+      background: rgba(80, 60, 30, 0.48);
+      border-radius: 1px;
+    }
+    .pl-bar {
+      position: absolute;
+      left: clamp(16px, 4vw, 56px);
+      right: clamp(16px, 4vw, 56px);
+      bottom: clamp(18px, 3.5vh, 36px);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: clamp(10px, 2vw, 20px);
+      cursor: default;
+    }
+    .pl-cap {
+      flex: 1;
+      min-width: 180px;
+      overflow: hidden;
+      padding-bottom: 0.15em;
+    }
+    .pl-cap > * {
+      display: block;
+      animation: pl-in 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    }
+    .pl-title {
+      font: 500 clamp(19px, 2.2vw, 27px)/1.15 ui-serif, Georgia, 'Times New Roman', serif;
+      color: var(--pl-ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .pl-sub {
+      margin-top: 3px;
+      font: 500 13px/1.4 'Figtree', ui-sans-serif, system-ui, sans-serif;
+      color: var(--pl-muted);
+    }
+    .pl-count {
+      font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: 0.14em;
+      color: var(--pl-muted);
+    }
+    .pl-count b {
+      color: var(--pl-ink);
+      font-weight: 700;
+    }
+    .pl-btn {
+      appearance: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 9999px;
+      border: 1px solid var(--pl-line);
+      background: rgba(255, 255, 255, 0.65);
+      color: inherit;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+    .pl-btn:hover {
+      background: var(--pl-ink);
+      color: var(--pl-bg);
+      border-color: var(--pl-ink);
+    }
+    .pl-btn:focus-visible {
+      outline: 2px solid #d24b3e;
+      outline-offset: 2px;
+    }
+    .pl-view-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0 16px;
+      height: 42px;
+      border-radius: 9999px;
+      border: 1px solid var(--pl-line);
+      background: rgba(255, 255, 255, 0.8);
+      font: 600 13px/1 'Figtree', ui-sans-serif, system-ui, sans-serif;
+      color: var(--pl-ink);
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+    .pl-view-btn:hover {
+      background: #d24b3e;
+      color: #ffffff;
+      border-color: #d24b3e;
+    }
+    @keyframes pl-in {
+      from { transform: translateY(100%); opacity: 0; }
+      to { transform: none; opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pl-cap > * { animation: none; }
+      .pl-print { transition: none; }
+    }
+
+    /* Decorative wave divider sizing */
+    .wave-divider {
+      display: block;
+      width: 100%;
+      height: clamp(32px, 4.5vw, 68px);
+      line-height: 0;
+    }
+
+    /* Hide scrollbar for clean mobile chips */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-epa-sun selection:text-epa-deep">
+
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <main id="home">
+
+    <!-- ============================================================
+         1 & 2. BRUSHA-INSPIRED ILLUSTRATED PAPER-CUT HERO + HEADER
+         Full-bleed cream paper canvas, animated meadow SVG, cursor-tracking
+         sun eyes, blinking eye card, flapping bird & hover-swap EPA photo
+         ============================================================ -->
+    <section id="brusha-hero" class="lm-card lm-grain relative isolate flex w-full flex-col overflow-hidden antialiased">
+
+      <!-- Integrated Transparent Header (Single Semantic <nav> Tree) -->
+      <header id="site-header" class="site-header lm-pad-x relative z-30 pt-[max(16px,calc(1.7*var(--u)))]">
+        <div class="header-inner flex items-center justify-between gap-4">
+
+          <!-- Brand Logo Mark + Wordmark with Coral Draw-Line Accent -->
+          <a href="#home" class="group flex items-center gap-2.5 sm:gap-3 shrink-0" aria-label="Enlighten Pramartis Academy home">
+            <span class="relative flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-white p-0.5 ring-1 ring-lm-ink/10 shadow-sm overflow-hidden transition-transform group-hover:scale-105">
+              <img src="assets/logo.jpg" alt="Enlighten Pramartis Academy emblem" class="w-full h-full object-contain" />
+            </span>
+            <span class="relative leading-none">
+              <span class="block font-heroDisplay font-extrabold tracking-tight text-[clamp(1.25rem,calc(1.9*var(--u)),1.8rem)] text-lm-primary">
+                EPA
+                <span class="text-lm-ink font-heroSans font-semibold text-[clamp(0.75rem,calc(0.95*var(--u)),0.95rem)] tracking-normal ml-1 hidden sm:inline">
+                  Nursery School
+                </span>
+              </span>
+              <!-- Signature coral brush stroke drawing under brand wordmark -->
+              <svg viewBox="0 0 180 12" class="w-full max-w-[140px] h-2.5 -mt-0.5 overflow-visible pointer-events-none" aria-hidden="true">
+                <path class="lm-logo-stroke" d="M2 7 C 46 2, 118 10, 178 4" fill="none" stroke="#d24b3e" stroke-width="3" stroke-linecap="round" />
+              </svg>
+            </span>
+          </a>
+
+          <!-- Navigation Links + Primary Pill CTA -->
+          <div class="flex items-center gap-2.5 md:gap-[max(20px,calc(2.4*var(--u)))]">
+            <nav class="site-nav flex items-center" aria-label="Primary">
+              <ul id="site-menu" class="site-menu text-[max(14px,calc(0.97*var(--u)))] font-medium" popover="auto">
+                <li>
+                  <a href="#programs" class="lm-nav-link block px-3 py-2 md:px-0 md:py-1 rounded-xl md:rounded-none hover:bg-white md:hover:bg-transparent">Programs</a>
+                </li>
+                <li>
+                  <a href="#why-epa" class="lm-nav-link block px-3 py-2 md:px-0 md:py-1 rounded-xl md:rounded-none hover:bg-white md:hover:bg-transparent">About</a>
+                </li>
+                <li>
+                  <a href="#activities" class="lm-nav-link block px-3 py-2 md:px-0 md:py-1 rounded-xl md:rounded-none hover:bg-white md:hover:bg-transparent">Activities</a>
+                </li>
+                <li>
+                  <a href="#gallery" class="lm-nav-link block px-3 py-2 md:px-0 md:py-1 rounded-xl md:rounded-none hover:bg-white md:hover:bg-transparent">Gallery</a>
+                </li>
+                <li>
+                  <a href="#updates" class="lm-nav-link block px-3 py-2 md:px-0 md:py-1 rounded-xl md:rounded-none hover:bg-white md:hover:bg-transparent">Events</a>
+                </li>
+              </ul>
+
+              <button
+                class="menu-button ml-2 inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-lm-ink/15 text-lm-ink bg-white/70 hover:bg-white transition-colors"
+                type="button"
+                aria-label="Toggle navigation menu"
+                popovertarget="site-menu"
+                popovertargetaction="toggle"
+                aria-controls="site-menu"
+              >
+                <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                  <path d="M4 7h16M4 12h16M4 17h12"/>
+                </svg>
+              </button>
+            </nav>
+
+            <!-- Primary Nav Pill CTA -->
+            <div class="lm-enter" style="--lm-delay: 0.45s; --lm-y: 6px; --lm-s: 0.96; --lm-dur: 0.45s;">
+              <a
+                href="#inquiry"
+                class="lm-cta-btn flex h-10 items-center gap-2 rounded-full px-4 text-[14px] font-medium sm:gap-2.5 sm:px-[18px] md:h-[max(36px,calc(2.65*var(--u)))] md:px-[max(18px,calc(1.4*var(--u)))] md:text-[max(14px,calc(1.06*var(--u)))]"
+              >
+                <span>Enroll Now</span>
+                <svg aria-hidden="true" class="lm-cta-arrow size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Hero Copy Layer (Masked Slide-Up Archivo Display Headline) -->
+      <div class="lm-copy lm-pad-x relative z-10 pt-[max(36px,calc(2.8*var(--u)))]">
+        <div class="lm-enter mb-[max(10px,calc(0.9*var(--u)))] inline-flex w-fit items-center gap-2 rounded-full bg-white/80 border border-lm-ink/10 px-3.5 py-1.5 backdrop-blur-sm" style="--lm-delay: 0.05s; --lm-y: 10px; --lm-dur: 0.55s;">
+          <span class="w-2 h-2 rounded-full bg-[#2f6b44]" aria-hidden="true"></span>
+          <span class="text-[12px] sm:text-[13px] font-semibold tracking-wide text-lm-ink">
+            Admissions Open 2026–27 · Est. 2012
+          </span>
+        </div>
+
+        <h1 id="main-heading" tabindex="-1" class="lm-headline flex flex-col">
+          <span class="-my-[0.06em] block overflow-hidden py-[0.06em] md:whitespace-nowrap">
+            <span class="lm-enter block" style="--lm-delay: 0.12s; --lm-y: 100%; --lm-dur: 0.72s;">Where Little</span>
+          </span>
+          <span class="-my-[0.06em] block overflow-hidden py-[0.06em] md:whitespace-nowrap">
+            <span class="lm-enter block" style="--lm-delay: 0.22s; --lm-y: 100%; --lm-dur: 0.72s;">Minds Bloom</span>
+          </span>
+        </h1>
+
+        <div class="lm-enter" style="--lm-delay: 0.34s; --lm-y: 16px; --lm-dur: 0.7s;">
+          <p class="lm-description mt-[max(16px,calc(1.1*var(--u)))] max-w-[540px] md:w-fit md:max-w-none md:pl-[calc(0.15*var(--u))]">
+            <span class="md:block">Enlighten Pramartis Academy — play-first nursery &amp; pre-primary school.</span>
+            <span class="md:block">Nurturing curiosity, kindness, and confident smiles every single day.</span>
+          </p>
+        </div>
+
+        <div class="lm-enter" style="--lm-delay: 0.44s; --lm-y: 16px; --lm-dur: 0.7s;">
+          <div class="mt-[max(20px,calc(1.4*var(--u)))] flex flex-wrap items-center gap-x-[max(24px,calc(2.3*var(--u)))] gap-y-4">
+            <a
+              href="#programs"
+              class="lm-cta-btn flex h-11 items-center gap-3 rounded-full px-6 text-[15px] font-medium md:h-[max(42px,calc(2.9*var(--u)))] md:px-[max(22px,calc(1.75*var(--u)))] md:text-[max(15px,calc(1.1*var(--u)))]"
+            >
+              <span>Explore Programs</span>
+              <svg aria-hidden="true" class="lm-cta-arrow size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a
+              href="#inquiry"
+              class="text-[15px] font-medium text-lm-ink underline decoration-[1.5px] underline-offset-[7px] hover:text-lm-primary transition-colors md:text-[max(15px,calc(1.15*var(--u)))]"
+            >
+              Book a campus visit
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paper-Cut Watercolor Filter Definitions -->
+      <svg width="0" height="0" aria-hidden="true" focusable="false" style="position: absolute;">
+        <filter id="lumora-paper" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.018 0.024" numOctaves="3" seed="7" result="blotNoise" />
+          <feColorMatrix in="blotNoise" type="matrix" values="1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1" result="blot" />
+          <feComposite in="SourceGraphic" in2="blot" operator="arithmetic" k1="0.22" k2="0.89" k3="0" k4="0" result="blotted" />
+          <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="3" result="grainNoise" />
+          <feColorMatrix in="grainNoise" type="matrix" values="1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1" result="grain" />
+          <feComposite in="blotted" in2="grain" operator="arithmetic" k1="0.12" k2="0.94" k3="0" k4="0" result="textured" />
+          <feComposite in="textured" in2="SourceGraphic" operator="in" />
+        </filter>
+        <filter id="lumora-paper-wide" x="-55%" y="-20%" width="210%" height="140%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.018 0.024" numOctaves="3" seed="7" result="blotNoise" />
+          <feColorMatrix in="blotNoise" type="matrix" values="1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1" result="blot" />
+          <feComposite in="SourceGraphic" in2="blot" operator="arithmetic" k1="0.22" k2="0.89" k3="0" k4="0" result="blotted" />
+          <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="3" result="grainNoise" />
+          <feColorMatrix in="grainNoise" type="matrix" values="1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1" result="grain" />
+          <feComposite in="blotted" in2="grain" operator="arithmetic" k1="0.12" k2="0.94" k3="0" k4="0" result="textured" />
+          <feComposite in="textured" in2="SourceGraphic" operator="in" />
+        </filter>
+      </svg>
+
+      <!-- Full-Width Interactive Paper-Cut Meadow Scene (1424 × 457 frame) -->
+      <div id="brusha-meadow" class="lm-illustration z-[2]" aria-hidden="true">
+        <!-- Procedural SVG layers injected here by script for exact Brusha paint order -->
+      </div>
+
+    </section>
+
+    <!-- ============================================================
+         4. INTERACTIVE NOTICE BOARD / HIGHLIGHTS BAR
+         ============================================================ -->
+    <section class="bg-white pt-10 pb-10 sm:pt-12 sm:pb-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl bg-epa-cream border border-epa-sun/40 shadow-card p-5 sm:p-6 flex flex-col md:flex-row md:items-center gap-5">
+          <div class="flex items-center gap-3.5 shrink-0">
+            <span class="w-12 h-12 rounded-2xl bg-epa-sun text-epa-deep flex items-center justify-center shadow-sm" aria-hidden="true">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8a6 6 0 00-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
+                <path d="M13.73 21a2 2 0 01-3.46 0"/>
+              </svg>
+            </span>
+            <div>
+              <h2 class="font-display text-lg font-bold text-epa-indigo leading-tight">Notice Board</h2>
+              <p class="text-xs font-bold uppercase tracking-wider text-epa-orange" id="notice-counter">Highlight 1 of 3</p>
+            </div>
+          </div>
+
+          <div class="hidden md:block w-px h-10 bg-epa-indigo/10" aria-hidden="true"></div>
+
+          <div class="flex-1 min-w-0" aria-live="polite">
+            <p id="notice-title" class="font-display text-base sm:text-lg font-semibold text-epa-indigo">
+              Admissions Open for Academic Session 2026–27
+            </p>
+            <p id="notice-desc" class="text-sm text-epa-muted mt-0.5">
+              Limited seats available for Playgroup, Nursery, Junior KG, and Senior KG. Book a guided morning visit with our educators.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0 self-start md:self-center">
+            <button
+              type="button"
+              id="notice-prev"
+              aria-label="Previous announcement"
+              class="w-10 h-10 rounded-full bg-white border border-epa-indigo/15 text-epa-indigo hover:bg-epa-indigo hover:text-white transition-colors flex items-center justify-center"
+            >
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 18l-6-6 6-6"/>
+              </svg>
+            </button>
+            <button
+              type="button"
+              id="notice-next"
+              aria-label="Next announcement"
+              class="w-10 h-10 rounded-full bg-white border border-epa-indigo/15 text-epa-indigo hover:bg-epa-indigo hover:text-white transition-colors flex items-center justify-center"
+            >
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18l6-6-6-6"/>
+              </svg>
+            </button>
+            <a
+              href="#updates"
+              class="ml-1 inline-flex items-center px-4 py-2.5 rounded-full bg-epa-indigo text-white text-xs sm:text-sm font-display font-semibold hover:bg-epa-royal transition-colors min-h-[40px]"
+            >
+              View Events
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. EARLY YEARS CURRICULUM (Pastel Arch Showcase — adapted from team-showcase.tsx)
+         4 overlapping tall arch cards in pastel tones (#F9D4D5, #D1E5E6, #EAE1DA, #FDEACC)
+         with spring hover lift & interactive curriculum detail strip below
+         ============================================================ -->
+    <section id="programs" class="w-full bg-white text-[#121212] py-16 sm:py-24 scroll-mt-20 overflow-x-clip">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center">
+
+        <!-- Header -->
+        <div class="max-w-2xl mb-12 sm:mb-14 reveal">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f8f6f1] border border-[#121212]/10 text-[#d24b3e] text-xs font-extrabold uppercase tracking-[0.14em] mb-4">
+            Early Years Curriculum
+          </span>
+          <h2 class="font-heroDisplay text-3xl sm:text-5xl font-extrabold uppercase tracking-[-0.03em] leading-[1.02] text-[#121212] mb-4">
+            Programs Designed for Every Stage
+          </h2>
+          <p class="font-heroSans text-base sm:text-lg text-[#4a4a48] mb-8 max-w-xl mx-auto leading-relaxed">
+            Gentle, age-appropriate milestones that blend joyful discovery with caring teacher mentorship and strong readiness for primary school.
+          </p>
+          <a
+            href="#inquiry"
+            class="lm-cta-btn inline-flex items-center gap-2.5 rounded-full px-7 py-3.5 font-heroSans text-[15px] font-semibold"
+          >
+            <span>Book a Campus Visit</span>
+            <svg aria-hidden="true" class="lm-cta-arrow size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- 4 Responsive Pastel Arch Cards (2×2 grid on mobile/tablet, 4-in-a-row on desktop) -->
+        <div
+          class="arch-row reveal w-full max-w-md sm:max-w-xl lg:max-w-none grid grid-cols-2 gap-4 sm:gap-6 lg:flex lg:justify-center lg:items-end lg:gap-5 px-1 pt-4 pb-3"
+          role="group"
+          aria-label="Early years programs by age group"
+        >
+          <!-- Playgroup -->
+          <button
+            type="button"
+            data-program="playgroup"
+            aria-pressed="true"
+            style="z-index: 4; --arch-delay: 0s; --arch-ring: #B4535A; --arch-shadow: rgba(180, 83, 90, 0.45);"
+            class="arch-card group relative w-full lg:max-w-[252px] h-[250px] min-[420px]:h-[275px] sm:h-[325px] lg:h-[365px] pt-9 sm:pt-12 pb-0 px-2.5 sm:px-3 rounded-t-[9999px] rounded-b-[1.35rem] bg-[#F9D4D5] flex flex-col items-center text-center overflow-hidden cursor-pointer focus-visible:outline-none"
+          >
+            <div class="relative z-10 text-[#121212] px-1">
+              <span class="block font-heroDisplay font-extrabold text-[14px] sm:text-base lg:text-lg tracking-tight uppercase">Playgroup</span>
+              <span class="block font-heroSans text-[11px] sm:text-xs lg:text-sm font-semibold text-[#121212]/75 mt-0.5">1.8 – 2.5 yrs</span>
+            </div>
+            <div class="absolute bottom-0 inset-x-0 h-[66%] sm:h-[68%] px-2.5 sm:px-3 pt-2 flex items-end justify-center">
+              <div class="w-full h-full rounded-t-[9999px] overflow-hidden ring-2 sm:ring-4 ring-white/80 shadow-md">
+                <img
+                  src="assets/craft-closeup.jpg"
+                  alt="Toddlers in Playgroup exploring finger and fork painting"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+            </div>
+          </button>
+
+          <!-- Nursery -->
+          <button
+            type="button"
+            data-program="nursery"
+            aria-pressed="false"
+            style="z-index: 3; --arch-delay: 0.12s; --arch-ring: #2F7278; --arch-shadow: rgba(47, 114, 120, 0.45);"
+            class="arch-card group relative w-full lg:max-w-[252px] h-[250px] min-[420px]:h-[275px] sm:h-[325px] lg:h-[365px] pt-9 sm:pt-12 pb-0 px-2.5 sm:px-3 rounded-t-[9999px] rounded-b-[1.35rem] bg-[#D1E5E6] flex flex-col items-center text-center overflow-hidden cursor-pointer focus-visible:outline-none"
+          >
+            <div class="relative z-10 text-[#121212] px-1">
+              <span class="block font-heroDisplay font-extrabold text-[14px] sm:text-base lg:text-lg tracking-tight uppercase">Nursery</span>
+              <span class="block font-heroSans text-[11px] sm:text-xs lg:text-sm font-semibold text-[#121212]/75 mt-0.5">2.5 – 3.5 yrs</span>
+            </div>
+            <div class="absolute bottom-0 inset-x-0 h-[66%] sm:h-[68%] px-2.5 sm:px-3 pt-2 flex items-end justify-center">
+              <div class="w-full h-full rounded-t-[9999px] overflow-hidden ring-2 sm:ring-4 ring-white/80 shadow-md">
+                <img
+                  src="assets/craft-teacher-1.jpg"
+                  alt="EPA teacher guiding Nursery students with fork painting"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+            </div>
+          </button>
+
+          <!-- Junior KG -->
+          <button
+            type="button"
+            data-program="junior-kg"
+            aria-pressed="false"
+            style="z-index: 2; --arch-delay: 0.24s; --arch-ring: #7A6655; --arch-shadow: rgba(122, 102, 85, 0.45);"
+            class="arch-card group relative w-full lg:max-w-[252px] h-[250px] min-[420px]:h-[275px] sm:h-[325px] lg:h-[365px] pt-9 sm:pt-12 pb-0 px-2.5 sm:px-3 rounded-t-[9999px] rounded-b-[1.35rem] bg-[#EAE1DA] flex flex-col items-center text-center overflow-hidden cursor-pointer focus-visible:outline-none"
+          >
+            <div class="relative z-10 text-[#121212] px-1">
+              <span class="block font-heroDisplay font-extrabold text-[14px] sm:text-base lg:text-lg tracking-tight uppercase">Junior KG</span>
+              <span class="block font-heroSans text-[11px] sm:text-xs lg:text-sm font-semibold text-[#121212]/75 mt-0.5">3.5 – 4.5 yrs</span>
+            </div>
+            <div class="absolute bottom-0 inset-x-0 h-[66%] sm:h-[68%] px-2.5 sm:px-3 pt-2 flex items-end justify-center">
+              <div class="w-full h-full rounded-t-[9999px] overflow-hidden ring-2 sm:ring-4 ring-white/80 shadow-md">
+                <img
+                  src="assets/flowers-day-2.jpg"
+                  alt="Junior KG students holding handmade Flowers Day paintings"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+            </div>
+          </button>
+
+          <!-- Senior KG -->
+          <button
+            type="button"
+            data-program="senior-kg"
+            aria-pressed="false"
+            style="z-index: 1; --arch-delay: 0.36s; --arch-ring: #B3781F; --arch-shadow: rgba(179, 120, 31, 0.45);"
+            class="arch-card group relative w-full lg:max-w-[252px] h-[250px] min-[420px]:h-[275px] sm:h-[325px] lg:h-[365px] pt-9 sm:pt-12 pb-0 px-2.5 sm:px-3 rounded-t-[9999px] rounded-b-[1.35rem] bg-[#FDEACC] flex flex-col items-center text-center overflow-hidden cursor-pointer focus-visible:outline-none"
+          >
+            <div class="relative z-10 text-[#121212] px-1">
+              <span class="block font-heroDisplay font-extrabold text-[14px] sm:text-base lg:text-lg tracking-tight uppercase">Senior KG</span>
+              <span class="block font-heroSans text-[11px] sm:text-xs lg:text-sm font-semibold text-[#121212]/75 mt-0.5">4.5 – 5.5 yrs</span>
+            </div>
+            <div class="absolute bottom-0 inset-x-0 h-[66%] sm:h-[68%] px-2.5 sm:px-3 pt-2 flex items-end justify-center">
+              <div class="w-full h-full rounded-t-[9999px] overflow-hidden ring-2 sm:ring-4 ring-white/80 shadow-md">
+                <img
+                  src="assets/teacher-group.jpg"
+                  alt="Senior KG students smiling with their teacher on Flowers Day"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+            </div>
+          </button>
+        </div>
+
+        <!-- Selected Program Detail Strip (Updates on hover, click, or keyboard focus) -->
+        <div
+          id="program-detail"
+          aria-live="polite"
+          class="mt-8 w-full max-w-4xl rounded-3xl bg-[#f8f6f1] border border-[#121212]/10 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-left shadow-sm"
+        >
+          <div class="flex items-start gap-3.5">
+            <span id="program-dot" class="mt-1 w-4 h-4 rounded-full bg-[#F9D4D5] ring-2 ring-[#121212]/25 shrink-0" aria-hidden="true"></span>
+            <div>
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                <h3 id="program-detail-title" class="font-heroDisplay text-lg sm:text-xl font-extrabold uppercase text-[#121212]">Playgroup</h3>
+                <span id="program-detail-meta" class="px-2.5 py-0.5 rounded-full bg-white border border-[#121212]/10 text-xs font-bold text-[#4a4a48]">
+                  1.8 – 2.5 yrs · 9:00 AM – 11:30 AM
+                </span>
+              </div>
+              <p id="program-detail-desc" class="text-sm sm:text-[15px] text-[#4a4a48] mt-1 leading-relaxed">
+                Sensory exploration, music, rhythm, gross-motor play, and warm social settling in a home-like classroom.
+              </p>
+            </div>
+          </div>
+          <a
+            id="program-detail-cta"
+            href="#inquiry"
+            class="w-full sm:w-auto shrink-0 inline-flex items-center justify-center gap-1.5 px-5 py-3 sm:py-2.5 rounded-full bg-[#121212] text-white font-heroSans text-sm font-semibold hover:bg-[#d24b3e] transition-colors whitespace-nowrap"
+          >
+            <span>Enquire for Playgroup</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <p class="mt-3 text-xs font-semibold text-[#59607E]">
+          Tap or hover any arch above to explore timings and learning focus.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. WHY FAMILIES CHOOSE EPA (Asymmetric Real Photos + Pillars)
+         ============================================================ -->
+    <section id="why-epa" class="relative bg-epa-cream py-16 sm:py-24 overflow-hidden scroll-mt-20">
+      <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-dots-soft opacity-50"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+
+          <!-- Left: Real EPA Photo Collage + ESTD 2012 Heritage Badge -->
+          <div class="lg:col-span-6 relative reveal">
+            <div class="relative max-w-xl mx-auto">
+              <!-- Top Main Photo -->
+              <div class="rounded-[2.25rem] overflow-hidden bg-white p-3 shadow-float rotate-[-1deg] hover:rotate-0 transition-transform duration-300">
+                <img
+                  src="assets/teacher-smile.jpg"
+                  alt="Smiling EPA teacher patiently guiding little boys through an art book craft activity"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  class="w-full aspect-[4/3] object-cover object-top rounded-[1.6rem]"
+                />
+              </div>
+
+              <!-- Overlapping Secondary Photo -->
+              <div class="w-[58%] ml-auto -mt-16 sm:-mt-24 mr-1 sm:mr-2 relative z-10 rounded-[1.75rem] overflow-hidden bg-white p-2.5 shadow-float rotate-[2deg] hover:rotate-0 transition-transform duration-300">
+                <img
+                  src="assets/craft-closeup.jpg"
+                  alt="Close-up of a toddler learning fork-stamping art with teacher guidance"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  class="w-full aspect-[4/3] object-cover rounded-[1.25rem]"
+                />
+              </div>
+
+              <!-- Circular Seal Badge echoing EPA crest -->
+              <div class="absolute bottom-6 left-2 sm:left-6 z-20 w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-epa-indigo text-white shadow-float border-4 border-epa-sun flex flex-col items-center justify-center text-center p-2">
+                <span class="text-[10px] font-extrabold uppercase tracking-[0.16em] text-epa-sun">Trusted</span>
+                <span class="font-display text-2xl sm:text-3xl font-bold leading-none my-0.5">2012</span>
+                <span class="text-[10px] font-bold text-white/90 leading-tight">Established<br/>Pre-School</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: 4 Core Differentiators -->
+          <div class="lg:col-span-6 space-y-8 reveal">
+            <div>
+              <span class="inline-block px-3.5 py-1 rounded-full bg-epa-orangeLight text-epa-orange text-xs font-extrabold uppercase tracking-wider mb-3">
+                Why Choose EPA
+              </span>
+              <h2 class="font-display text-3xl sm:text-4xl font-bold text-epa-indigo leading-tight">
+                Nurturing Hearts &amp; Minds With Personal Attention
+              </h2>
+              <p class="mt-3 text-base text-epa-muted leading-relaxed">
+                Every child learns at their own joyful rhythm. At Enlighten Pramartis Academy, dedicated educators combine structured early-childhood pedagogy with genuine warmth and parent transparency.
+              </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="rounded-2xl bg-white p-5 shadow-card border border-epa-indigo/5">
+                <span class="w-11 h-11 rounded-xl bg-epa-coralLight text-epa-coral flex items-center justify-center mb-3" aria-hidden="true">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 000-7.8z"/>
+                  </svg>
+                </span>
+                <h3 class="font-display text-lg font-bold text-epa-indigo">Caring Educators</h3>
+                <p class="text-sm text-epa-muted mt-1 leading-relaxed">Patient, trained early-years teachers who know every child’s strengths and comfort zone.</p>
+              </div>
+
+              <div class="rounded-2xl bg-white p-5 shadow-card border border-epa-indigo/5">
+                <span class="w-11 h-11 rounded-xl bg-epa-sunLight text-[#B97D00] flex items-center justify-center mb-3" aria-hidden="true">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2a7 7 0 00-4 12.7V17a1 1 0 001 1h6a1 1 0 001-1v-2.3A7 7 0 0012 2z"/>
+                    <path d="M9 21h6"/>
+                  </svg>
+                </span>
+                <h3 class="font-display text-lg font-bold text-epa-indigo">Hands-On Learning</h3>
+                <p class="text-sm text-epa-muted mt-1 leading-relaxed">Craft days, sensory tables, themed celebrations, and playful concepts instead of rote memorization.</p>
+              </div>
+
+              <div class="rounded-2xl bg-white p-5 shadow-card border border-epa-indigo/5">
+                <span class="w-11 h-11 rounded-xl bg-epa-greenLight text-epa-green flex items-center justify-center mb-3" aria-hidden="true">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3l8 3.5V12c0 4.8-3.4 8.2-8 9.5C7.4 20.2 4 16.8 4 12V6.5L12 3z"/>
+                    <path d="M9.5 12l1.8 1.8L15 10"/>
+                  </svg>
+                </span>
+                <h3 class="font-display text-lg font-bold text-epa-indigo">Safe &amp; Hygienic</h3>
+                <p class="text-sm text-epa-muted mt-1 leading-relaxed">Child-sized furniture, supervised dispersal, clean classrooms, and attentive daily health checks.</p>
+              </div>
+
+              <div class="rounded-2xl bg-white p-5 shadow-card border border-epa-indigo/5">
+                <span class="w-11 h-11 rounded-xl bg-epa-skyLight text-epa-sky flex items-center justify-center mb-3" aria-hidden="true">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                  </svg>
+                </span>
+                <h3 class="font-display text-lg font-bold text-epa-indigo">Parent Partnership</h3>
+                <p class="text-sm text-epa-muted mt-1 leading-relaxed">Regular photo updates, milestone check-ins, and open teacher conversations every week.</p>
+              </div>
+            </div>
+
+            <!-- Compact Daily Rhythm Bar -->
+            <div class="rounded-2xl bg-white p-4 sm:p-5 border border-epa-indigo/10 shadow-sm">
+              <p class="text-xs font-extrabold uppercase tracking-wider text-epa-indigo mb-3">A Typical Joyful Morning at EPA</p>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-epa-sun shrink-0"></span>
+                  <span><strong class="block text-epa-indigo">Welcome Circle</strong>Rhymes &amp; prayers</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-epa-sky shrink-0"></span>
+                  <span><strong class="block text-epa-indigo">Discovery Time</strong>Phonics &amp; numbers</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-epa-coral shrink-0"></span>
+                  <span><strong class="block text-epa-indigo">Art &amp; Snack</strong>Craft &amp; sharing</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-epa-green shrink-0"></span>
+                  <span><strong class="block text-epa-indigo">Active Play</strong>Games &amp; stories</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. ROYAL INDIGO ACTIVITIES SHOWCASE (Interactive Filter Tabs)
+         Refined nod to the bold indigo showcase band in the reference
+         ============================================================ -->
+    <section id="activities" class="relative bg-epa-indigo text-white overflow-hidden scroll-mt-20">
+      <!-- Top wave transition from cream to royal indigo -->
+      <svg aria-hidden="true" class="wave-divider text-epa-cream bg-epa-indigo -mb-px" viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path fill="currentColor" d="M0,0 L1440,0 L1440,34 C1180,82 960,12 680,46 C420,76 200,18 0,48 Z"/>
+      </svg>
+
+      <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-dots-light opacity-50"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute -bottom-24 -right-20 w-96 h-96 rounded-full bg-epa-sky/20 blur-3xl"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal">
+          <div class="max-w-2xl">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-white/12 text-epa-sun text-xs font-extrabold uppercase tracking-wider mb-3">
+              Co-Curricular Life
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight">
+              Meaningful Activities Kids Truly Love
+            </h2>
+            <p class="mt-3 text-white/80 text-base sm:text-lg">
+              From creative art workshops to vibrant festival celebrations, every activity sparks imagination, motor skills, and friendship.
+            </p>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="group" aria-label="Filter activities">
+            <button type="button" data-filter="all" aria-pressed="true" class="activity-tab px-4 py-2.5 rounded-full text-sm font-display font-semibold bg-epa-sun text-epa-deep transition-colors whitespace-nowrap min-h-[42px]">
+              All Activities
+            </button>
+            <button type="button" data-filter="craft" aria-pressed="false" class="activity-tab px-4 py-2.5 rounded-full text-sm font-display font-semibold bg-white/10 text-white hover:bg-white/20 transition-colors whitespace-nowrap min-h-[42px]">
+              Art &amp; Craft
+            </button>
+            <button type="button" data-filter="celebration" aria-pressed="false" class="activity-tab px-4 py-2.5 rounded-full text-sm font-display font-semibold bg-white/10 text-white hover:bg-white/20 transition-colors whitespace-nowrap min-h-[42px]">
+              Celebrations
+            </button>
+            <button type="button" data-filter="play" aria-pressed="false" class="activity-tab px-4 py-2.5 rounded-full text-sm font-display font-semibold bg-white/10 text-white hover:bg-white/20 transition-colors whitespace-nowrap min-h-[42px]">
+              Classroom Play
+            </button>
+          </div>
+        </div>
+
+        <!-- Activity Cards Grid -->
+        <div id="activity-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article data-category="craft" class="activity-card group rounded-3xl bg-white/8 border border-white/15 overflow-hidden hover:bg-white/12 transition-all duration-300">
+            <div class="aspect-[16/10] overflow-hidden">
+              <img src="assets/craft-duo.jpg" alt="Teacher helping two children create fork-painted flowers" loading="lazy" width="1200" height="800" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-5">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-epa-coral/90 text-white text-[11px] font-bold uppercase tracking-wider mb-2">Art &amp; Craft</span>
+              <h3 class="font-display text-xl font-semibold text-white">Fork &amp; Finger Painting</h3>
+              <p class="text-sm text-white/75 mt-1.5 leading-relaxed">Developing fine motor control and color recognition through joyful tactile art projects.</p>
+            </div>
+          </article>
+
+          <article data-category="celebration" class="activity-card group rounded-3xl bg-white/8 border border-white/15 overflow-hidden hover:bg-white/12 transition-all duration-300">
+            <div class="aspect-[16/10] overflow-hidden">
+              <img src="assets/flowers-day-2.jpg" alt="Children standing together for Flowers Day Celebration showing handmade bouquets" loading="lazy" width="1200" height="800" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-5">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-epa-sun text-epa-deep text-[11px] font-bold uppercase tracking-wider mb-2">Celebrations</span>
+              <h3 class="font-display text-xl font-semibold text-white">Flowers Day &amp; Theme Days</h3>
+              <p class="text-sm text-white/75 mt-1.5 leading-relaxed">Color days, cultural festivals, and stage moments that build happy memories and confidence.</p>
+            </div>
+          </article>
+
+          <article data-category="play" class="activity-card group rounded-3xl bg-white/8 border border-white/15 overflow-hidden hover:bg-white/12 transition-all duration-300">
+            <div class="aspect-[16/10] overflow-hidden">
+              <img src="assets/table-activity.jpg" alt="Group of nursery students gathered around a bright round table doing guided scrapbooking" loading="lazy" width="1200" height="800" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-5">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-epa-green text-white text-[11px] font-bold uppercase tracking-wider mb-2">Classroom Play</span>
+              <h3 class="font-display text-xl font-semibold text-white">Circle Table Discovery</h3>
+              <p class="text-sm text-white/75 mt-1.5 leading-relaxed">Collaborative table play, puzzles, and sharing activities designed for small-group bonding.</p>
+            </div>
+          </article>
+
+          <article data-category="celebration" class="activity-card group rounded-3xl bg-white/8 border border-white/15 overflow-hidden hover:bg-white/12 transition-all duration-300">
+            <div class="aspect-[16/10] overflow-hidden">
+              <img src="assets/teacher-group.jpg" alt="Teacher posing warmly with pre-primary students at Flowers Day showcase" loading="lazy" width="1200" height="800" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-5">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-epa-sky text-white text-[11px] font-bold uppercase tracking-wider mb-2">Celebrations</span>
+              <h3 class="font-display text-xl font-semibold text-white">Stage &amp; Storytelling</h3>
+              <p class="text-sm text-white/75 mt-1.5 leading-relaxed">Show-and-tell sessions, group rhymes, and nature appreciation guided with gentle encouragement.</p>
+            </div>
+          </article>
+
+          <article data-category="craft" class="activity-card group rounded-3xl bg-white/8 border border-white/15 overflow-hidden hover:bg-white/12 transition-all duration-300">
+            <div class="aspect-[16/10] overflow-hidden">
+              <img src="assets/craft-boy-pink.jpg" alt="Young boy painting with teacher's help at green table" loading="lazy" width="1200" height="800" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-5">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-epa-orange text-white text-[11px] font-bold uppercase tracking-wider mb-2">Art &amp; Craft</span>
+              <h3 class="font-display text-xl font-semibold text-white">Guided Creative Studios</h3>
+              <p class="text-sm text-white/75 mt-1.5 leading-relaxed">One-on-one teacher coaching so even our youngest toddlers feel proud of what they make.</p>
+            </div>
+          </article>
+
+          <article data-category="play" class="activity-card group rounded-3xl bg-white/8 border border-white/15 overflow-hidden hover:bg-white/12 transition-all duration-300">
+            <div class="aspect-[16/10] overflow-hidden">
+              <img src="assets/class-group-2.jpg" alt="Happy classroom group holding up colorful paper artworks" loading="lazy" width="1200" height="800" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-5">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-epa-green text-white text-[11px] font-bold uppercase tracking-wider mb-2">Classroom Play</span>
+              <h3 class="font-display text-xl font-semibold text-white">Proud Achievement Days</h3>
+              <p class="text-sm text-white/75 mt-1.5 leading-relaxed">Take-home craft folders and mini showcases that let parents celebrate every milestone.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Bottom wave back into warm cream paper for Interactive Sticker Pile -->
+      <svg aria-hidden="true" class="wave-divider text-[#f8f6f1] -mt-px" viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path fill="currentColor" d="M0,38 C280,82 540,4 860,46 C1120,78 1310,20 1440,34 L1440,80 L0,80 Z"/>
+      </svg>
+    </section>
+
+    <!-- ============================================================
+         7b. INTERACTIVE STICKER PLAYGROUND (Adapted from sticker-pile.tsx)
+         Real 2D physics in vanilla JS with 22 kid-safe die-cut stickers:
+         rain in, bounce off "PLAY. LEARN. SHINE." letters, grab & throw,
+         sweep to scatter, click empty space to drop more, jump on scroll!
+         ============================================================ -->
+    <section
+      id="sticker-playground"
+      aria-label="Interactive Sticker Playground"
+      class="lm-grain relative h-[36rem] sm:h-[42rem] w-full overflow-hidden select-none touch-pan-y bg-[#f8f6f1] text-[#121212] border-b border-[#121212]/10"
+    >
+      <!-- Stickers render in this pointer-events-none physics layer -->
+      <div id="sticker-layer" aria-hidden="true" class="pointer-events-none absolute inset-0"></div>
+
+      <!-- Foreground copy & controls (solid text marked data-pile-solid catches falling stickers) -->
+      <div class="pointer-events-none relative z-10 flex h-full flex-col items-center justify-center px-6 pb-[14vh] sm:pb-[16vh] text-center">
+        <span
+          class="pointer-events-auto inline-flex items-center gap-2 rounded-full bg-white/85 border border-[#121212]/10 px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.14em] text-epa-indigo shadow-sm mb-5 backdrop-blur-sm"
+        >
+          <span class="w-2 h-2 rounded-full bg-[#d24b3e]" aria-hidden="true"></span>
+          Interactive Play Zone
+        </span>
+
+        <h2
+          data-pile-solid
+          class="font-heroDisplay font-extrabold uppercase tracking-[-0.04em] leading-[0.9] text-[clamp(2.9rem,9.5vw,7.4rem)] text-[#121212]"
+        >
+          Play.<br />Learn. Shine.
+        </h2>
+
+        <p class="mt-5 max-w-[26rem] font-heroSans text-[15px] sm:text-[17px] leading-relaxed font-medium text-[#4a4a48]">
+          Click anywhere to drop a sticker, grab &amp; throw one, or sweep through the pile — just like playtime at EPA.
+        </p>
+
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+          <button
+            type="button"
+            id="sticker-drop-btn"
+            data-pile-ignore
+            class="pointer-events-auto inline-flex items-center gap-2 rounded-full bg-[#121212] text-white px-6 py-3 font-heroSans text-[15px] font-semibold shadow-sm hover:bg-[#d24b3e] active:scale-[0.97] transition-all"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14M5 12l7 7 7-7"/>
+            </svg>
+            <span>Drop More</span>
+          </button>
+
+          <button
+            type="button"
+            id="sticker-reset-btn"
+            data-pile-ignore
+            class="pointer-events-auto inline-flex items-center gap-2 rounded-full bg-white text-[#121212] border border-[#121212]/15 px-5 py-3 font-heroSans text-[15px] font-semibold shadow-sm hover:border-[#121212]/40 active:scale-[0.97] transition-all"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 109-9 9.75 9.75 0 00-6.74 2.74L3 8"/><path d="M3 3v5h5"/>
+            </svg>
+            <span>Reset Pile</span>
+          </button>
+
+          <a
+            href="#inquiry"
+            class="pointer-events-auto inline-flex items-center gap-1.5 px-4 py-2.5 font-heroSans text-[15px] font-semibold text-[#121212] underline decoration-[1.5px] underline-offset-[6px] hover:text-[#d24b3e] transition-colors"
+          >
+            Book a visit
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. FRESH SPROUT GREEN ENROLLMENT CALLOUT BANNER
+         ============================================================ -->
+    <section class="bg-white py-12 sm:py-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal rounded-[2.25rem] bg-gradient-to-r from-[#1FA363] via-[#1C985C] to-[#0099DC] text-white p-7 sm:p-10 shadow-soft flex flex-col lg:flex-row lg:items-center justify-between gap-6 relative overflow-hidden">
+          <div aria-hidden="true" class="pointer-events-none absolute -top-12 right-10 w-52 h-52 rounded-full bg-white/10"></div>
+          <div class="relative max-w-xl">
+            <p class="text-xs font-extrabold uppercase tracking-[0.16em] text-epa-sun mb-1.5">Visit Our Campus</p>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold leading-snug">
+              Give your child a warm, joyful start to lifelong learning.
+            </h2>
+            <p class="text-sm sm:text-base text-white/90 mt-1.5">
+              Meet our teachers, tour our classrooms, and experience the EPA smile in person.
+            </p>
+          </div>
+          <div class="relative flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
+            <a
+              href="#inquiry"
+              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-epa-indigo font-display font-bold text-sm sm:text-base shadow-md hover:bg-epa-sun hover:text-epa-deep transition-colors"
+            >
+              Enroll Your Child
+            </a>
+            <a
+              href="tel:+910000000000"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-epa-deep/25 border border-white/35 text-white font-semibold text-sm sm:text-base hover:bg-epa-deep/40 transition-colors"
+              title="Placeholder phone number — replace before launch"
+            >
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/>
+              </svg>
+              <span>+91 98XXX XXXXX</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. HANGING POLAROID PHOTO GALLERY (Adapted from polaroid-line-carousel.tsx)
+         Drag, click any print, arrow keys, gentle breeze sway & pendulum physics.
+         Click the centered print or "View Full" to open the native <dialog> lightbox.
+         ============================================================ -->
+    <section id="gallery" class="bg-[#efece6] pt-14 sm:pt-20 scroll-mt-20 border-t border-[#161513]/8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-4 sm:mb-6 reveal">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-white/85 border border-[#161513]/10 text-[#d24b3e] text-xs font-extrabold uppercase tracking-[0.14em] mb-3">
+          Moments That Matter
+        </span>
+        <h2 class="font-heroDisplay text-3xl sm:text-5xl font-extrabold uppercase tracking-[-0.03em] text-[#161513]">
+          Inside Our Happy Classrooms
+        </h2>
+        <p class="mt-3 text-sm sm:text-base text-[#4a4a48] max-w-xl mx-auto font-heroSans">
+          Real smiles and celebrations hanging on our classroom line. Drag the string, use arrow keys, or tap the center print to view full size.
+        </p>
+      </div>
+
+      <!-- Hanging Polaroid Line Stage -->
+      <div
+        id="polaroid-carousel"
+        class="pl-root"
+        style="height: clamp(460px, 66svh, 640px); --pl-bg: #efece6; --pl-ink: #161513; --pl-muted: color-mix(in srgb, #161513 58%, transparent); --pl-line: color-mix(in srgb, #161513 18%, transparent);"
+        data-drag="0"
+        role="region"
+        aria-roledescription="carousel"
+        aria-label="EPA classroom photo gallery"
+        tabindex="0"
+      >
+        <svg class="pl-string" aria-hidden="true">
+          <path id="pl-string-path" fill="none" stroke="#8a7f72" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+
+        <!-- Polaroid slides injected by vanilla JS -->
+        <div id="pl-track"></div>
+
+        <!-- Bottom caption & control bar -->
+        <div class="pl-bar">
+          <div class="pl-cap" id="pl-cap" aria-hidden="true">
+            <span class="pl-title" id="pl-title">Flowers Day Celebration</span>
+            <span class="pl-sub" id="pl-sub">Little artists proudly showcasing their flower-pot paintings.</span>
+          </div>
+          <span class="pl-count" aria-hidden="true"><b id="pl-idx">01</b> / <span id="pl-total">08</span></span>
+          <button type="button" class="pl-view-btn" id="pl-expand-btn" aria-label="View current photo full size">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+            </svg>
+            <span class="hidden sm:inline">View Full</span>
+          </button>
+          <button type="button" class="pl-btn" id="pl-prev-btn" aria-label="Previous photo">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M10 3 5 8l5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button type="button" class="pl-btn" id="pl-next-btn" aria-label="Next photo">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="m6 3 5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <div id="pl-live" class="visually-hidden" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         10. PARENTS' TESTIMONIALS (Refined Coral-Berry Accent Band)
+         ============================================================ -->
+    <section class="relative bg-gradient-to-br from-[#D92D66] via-[#E53E72] to-[#F15A24] text-white overflow-hidden">
+      <svg aria-hidden="true" class="wave-divider text-[#efece6] -mb-px" viewBox="0 0 1440 72" preserveAspectRatio="none">
+        <path fill="currentColor" d="M0,0 L1440,0 L1440,42 C1160,8 880,68 620,38 C360,8 160,54 0,32 Z"/>
+      </svg>
+
+      <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-dots-light opacity-40"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-4 space-y-5 reveal">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-white/18 text-white text-xs font-extrabold uppercase tracking-wider">
+              Parents’ Voices
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight">
+              Loved &amp; Trusted by EPA Families
+            </h2>
+            <p class="text-white/90 text-sm sm:text-base leading-relaxed">
+              Sample parent stories shown for design approval — ready to be replaced with verified EPA parent testimonials.
+            </p>
+            <div class="flex items-center gap-3 pt-1">
+              <button
+                type="button"
+                id="testi-prev"
+                aria-label="Previous testimonial"
+                class="w-11 h-11 rounded-full bg-white/20 hover:bg-white hover:text-epa-coral border border-white/30 transition-colors flex items-center justify-center"
+              >
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 18l-6-6 6-6"/>
+                </svg>
+              </button>
+              <button
+                type="button"
+                id="testi-next"
+                aria-label="Next testimonial"
+                class="w-11 h-11 rounded-full bg-white/20 hover:bg-white hover:text-epa-coral border border-white/30 transition-colors flex items-center justify-center"
+              >
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 18l6-6-6-6"/>
+                </svg>
+              </button>
+              <span id="testi-indicator" class="text-xs font-bold tracking-wider text-white/90 ml-1">1 / 3</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 reveal">
+            <figure class="rounded-[2.25rem] bg-white text-epa-ink p-7 sm:p-10 shadow-float relative" aria-live="polite">
+              <svg class="w-12 h-12 text-epa-coral/20 mb-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M7.17 6C4.87 6 3 7.87 3 10.17c0 2.08 1.54 3.8 3.55 4.1-.3 1.75-1.4 3.1-2.8 3.83l.9 1.65C7.6 18.2 9.5 15.3 9.5 11.4V6H7.17zm10 0c-2.3 0-4.17 1.87-4.17 4.17 0 2.08 1.54 3.8 3.55 4.1-.3 1.75-1.4 3.1-2.8 3.83l.9 1.65c2.95-1.55 4.85-4.45 4.85-8.35V6h-2.33z"/>
+              </svg>
+              <blockquote id="testi-quote" class="text-lg sm:text-xl font-medium text-epa-indigo leading-relaxed">
+                “My daughter wakes up excited every morning to go to EPA! The teachers are so affectionate and patient, and watching her proudly bring home her fork-painted flower craft melted our hearts.”
+              </blockquote>
+              <figcaption class="mt-6 pt-5 border-t border-epa-indigo/10 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                  <div id="testi-avatar" class="w-12 h-12 rounded-2xl bg-epa-sun text-epa-deep font-display text-lg font-bold flex items-center justify-center">
+                    PM
+                  </div>
+                  <div>
+                    <div id="testi-author" class="font-display text-lg font-bold text-epa-indigo">Priya Mukherjee</div>
+                    <div id="testi-role" class="text-xs sm:text-sm font-semibold text-epa-muted">Parent of Nursery Student · Sample Review</div>
+                  </div>
+                </div>
+                <div class="hidden sm:flex items-center gap-0.5 text-epa-sun" role="img" aria-label="5 out of 5 stars">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+                </div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <svg aria-hidden="true" class="wave-divider text-epa-cream -mt-px" viewBox="0 0 1440 72" preserveAspectRatio="none">
+        <path fill="currentColor" d="M0,44 C260,6 560,72 880,32 C1140,2 1320,48 1440,36 L1440,72 L0,72 Z"/>
+      </svg>
+    </section>
+
+    <!-- ============================================================
+         11. LATEST EVENTS & SCHOOL UPDATES
+         ============================================================ -->
+    <section id="updates" class="bg-epa-cream py-16 sm:py-20 scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal">
+          <div>
+            <span class="inline-block px-3.5 py-1 rounded-full bg-epa-skyLight text-epa-sky text-xs font-extrabold uppercase tracking-wider mb-3">
+              Campus Journal
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-epa-indigo">
+              Latest News &amp; Celebrations
+            </h2>
+          </div>
+          <a href="#gallery" class="inline-flex items-center gap-1.5 font-display font-semibold text-epa-indigo hover:text-epa-orange transition-colors">
+            Explore Photo Gallery <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 reveal">
+          <article class="group rounded-[1.85rem] bg-white border border-epa-indigo/8 shadow-card overflow-hidden flex flex-col hover:-translate-y-1 transition-all duration-300">
+            <div class="aspect-[16/10] overflow-hidden">
+              <img src="assets/flowers-day-1.jpg" alt="Flowers Day Celebration group photo" loading="lazy" width="1200" height="800" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-epa-coral mb-2">Celebration Highlight</span>
+              <h3 class="font-display text-xl font-bold text-epa-indigo leading-snug">
+                Vibrant Flowers Day Celebration
+              </h3>
+              <p class="text-sm text-epa-muted mt-2 leading-relaxed flex-1">
+                Our little artists learned about nature, colors, and sharing while showcasing handmade flower-pot paintings on stage.
+              </p>
+              <a href="#gallery" class="mt-4 inline-flex items-center gap-1 text-sm font-bold text-epa-indigo hover:text-epa-orange">
+                See Photos <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="group rounded-[1.85rem] bg-white border border-epa-indigo/8 shadow-card overflow-hidden flex flex-col hover:-translate-y-1 transition-all duration-300">
+            <div class="aspect-[16/10] overflow-hidden">
+              <img src="assets/craft-closeup.jpg" alt="Toddlers learning fork painting technique" loading="lazy" width="1200" height="800" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-epa-orange mb-2">Art Workshop</span>
+              <h3 class="font-display text-xl font-bold text-epa-indigo leading-snug">
+                Creative Fork-Painting Morning
+              </h3>
+              <p class="text-sm text-epa-muted mt-2 leading-relaxed flex-1">
+                Hands-on sensory crafting helped our Nursery and Playgroup toddlers turn everyday tools into bright blossoms.
+              </p>
+              <a href="#activities" class="mt-4 inline-flex items-center gap-1 text-sm font-bold text-epa-indigo hover:text-epa-orange">
+                Explore Activities <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="group rounded-[1.85rem] bg-white border border-epa-indigo/8 shadow-card overflow-hidden flex flex-col hover:-translate-y-1 transition-all duration-300">
+            <div class="aspect-[16/10] overflow-hidden">
+              <img src="assets/teacher-talk.jpg" alt="EPA teacher speaking gently with students" loading="lazy" width="1200" height="800" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-epa-green mb-2">Admissions Update</span>
+              <h3 class="font-display text-xl font-bold text-epa-indigo leading-snug">
+                Admissions Open for 2026–27
+              </h3>
+              <p class="text-sm text-epa-muted mt-2 leading-relaxed flex-1">
+                We welcome parents to schedule a campus walkthrough, meet our educators, and reserve seats for the upcoming term.
+              </p>
+              <a href="#inquiry" class="mt-4 inline-flex items-center gap-1 text-sm font-bold text-epa-indigo hover:text-epa-orange">
+                Book a Visit <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         12. ADMISSION & CAMPUS VISIT INQUIRY SECTION
+         Accessible validation (:user-invalid + aria-invalid sync + live region)
+         ============================================================ -->
+    <section id="inquiry" class="bg-epa-cream pt-6 pb-20 sm:pb-24 scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal rounded-[2.5rem] bg-white shadow-float border border-epa-indigo/8 overflow-hidden grid lg:grid-cols-12">
+
+          <!-- Left Info Panel (Deep Indigo + Warm Accents) -->
+          <div class="lg:col-span-5 bg-epa-indigo text-white p-8 sm:p-10 lg:p-12 relative overflow-hidden flex flex-col justify-between">
+            <div aria-hidden="true" class="pointer-events-none absolute -top-16 -right-16 w-56 h-56 rounded-full bg-epa-sun/20 blur-2xl"></div>
+            <div aria-hidden="true" class="pointer-events-none absolute -bottom-16 -left-16 w-56 h-56 rounded-full bg-epa-sky/25 blur-2xl"></div>
+
+            <div class="relative space-y-6">
+              <div>
+                <span class="inline-block px-3 py-1 rounded-full bg-epa-sun text-epa-deep text-xs font-extrabold uppercase tracking-wider mb-3">
+                  Admissions Enquiry
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight">
+                  Let’s Plan Your Child’s First Visit
+                </h2>
+                <p class="mt-3 text-white/80 text-sm sm:text-base leading-relaxed">
+                  Share your details and our admissions coordinator will call you back to schedule a friendly school tour.
+                </p>
+              </div>
+
+              <ul class="space-y-4 text-sm text-white/90">
+                <li class="flex items-start gap-3">
+                  <span class="w-9 h-9 rounded-xl bg-white/12 text-epa-sun flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <strong class="block text-white font-semibold">Campus Address</strong>
+                    <span class="text-white/75">EPA School Campus Address (Placeholder for client confirmation)</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-9 h-9 rounded-xl bg-white/12 text-epa-sky flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <strong class="block text-white font-semibold">Admissions Desk</strong>
+                    <span class="text-white/75">+91 98XXX XXXXX · admissions@epaschool.example</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-9 h-9 rounded-xl bg-white/12 text-epa-green flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round">
+                      <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <strong class="block text-white font-semibold">Visiting Hours</strong>
+                    <span class="text-white/75">Monday – Saturday · 9:00 AM to 1:30 PM</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="relative mt-8 pt-6 border-t border-white/15 flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-white p-0.5 overflow-hidden shrink-0">
+                <img src="assets/logo.jpg" alt="" class="w-full h-full object-contain" />
+              </div>
+              <p class="text-xs text-white/80 leading-snug">
+                <strong class="text-white block">Enlighten Pramartis Academy</strong>
+                Knowledge · Power · Success · ESTD 2012
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Form Panel (Soft Sunbeam Gold Card Styling) -->
+          <div class="lg:col-span-7 p-8 sm:p-10 lg:p-12 bg-gradient-to-br from-[#FFFDF7] to-[#FFF6DA]">
+            <h3 class="font-display text-2xl font-bold text-epa-indigo mb-1">Request a Callback</h3>
+            <p class="text-sm text-epa-muted mb-6">Mockup demo form — validation works live; submissions display a confirmation preview only.</p>
+
+            <form id="inquiry-form" class="space-y-5" novalidate>
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="parent-name" class="block text-sm font-bold text-epa-indigo mb-1">Parent / Guardian Name *</label>
+                  <span id="parent-name-hint" class="block text-xs text-epa-muted mb-1.5">Enter your full name</span>
+                  <input
+                    id="parent-name"
+                    name="parentName"
+                    type="text"
+                    required
+                    minlength="2"
+                    autocomplete="name"
+                    aria-describedby="parent-name-hint"
+                    data-error="parent-name-error"
+                    placeholder="e.g., Ananya Sharma"
+                    class="form-control w-full px-4 py-3 rounded-2xl border-2 border-epa-indigo/15 bg-white text-epa-ink placeholder:text-epa-muted/60 font-medium focus:border-epa-indigo focus:outline-none transition-colors"
+                  />
+                  <div id="parent-name-error" class="form-error">
+                    <span role="img" aria-label="Error">⚠</span> Please enter your full name (at least 2 characters).
+                  </div>
+                </div>
+
+                <div>
+                  <label for="parent-phone" class="block text-sm font-bold text-epa-indigo mb-1">Phone Number *</label>
+                  <span id="parent-phone-hint" class="block text-xs text-epa-muted mb-1.5">10-digit mobile number</span>
+                  <input
+                    id="parent-phone"
+                    name="phone"
+                    type="tel"
+                    required
+                    pattern="[0-9+\-\s]{10,15}"
+                    autocomplete="tel"
+                    aria-describedby="parent-phone-hint"
+                    data-error="parent-phone-error"
+                    placeholder="e.g., 98765 43210"
+                    class="form-control w-full px-4 py-3 rounded-2xl border-2 border-epa-indigo/15 bg-white text-epa-ink placeholder:text-epa-muted/60 font-medium focus:border-epa-indigo focus:outline-none transition-colors"
+                  />
+                  <div id="parent-phone-error" class="form-error">
+                    <span role="img" aria-label="Error">⚠</span> Enter a valid 10–15 digit phone number.
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="parent-email" class="block text-sm font-bold text-epa-indigo mb-1">Email Address</label>
+                  <span id="parent-email-hint" class="block text-xs text-epa-muted mb-1.5">Format: you@example.com (optional)</span>
+                  <input
+                    id="parent-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    aria-describedby="parent-email-hint"
+                    data-error="parent-email-error"
+                    placeholder="you@example.com"
+                    class="form-control w-full px-4 py-3 rounded-2xl border-2 border-epa-indigo/15 bg-white text-epa-ink placeholder:text-epa-muted/60 font-medium focus:border-epa-indigo focus:outline-none transition-colors"
+                  />
+                  <div id="parent-email-error" class="form-error">
+                    <span role="img" aria-label="Error">⚠</span> Enter an email address in the format you@example.com.
+                  </div>
+                </div>
+
+                <div>
+                  <label for="child-program" class="block text-sm font-bold text-epa-indigo mb-1">Program of Interest *</label>
+                  <span id="child-program-hint" class="block text-xs text-epa-muted mb-1.5">Choose based on child’s age</span>
+                  <select
+                    id="child-program"
+                    name="program"
+                    required
+                    aria-describedby="child-program-hint"
+                    data-error="child-program-error"
+                    class="form-control w-full px-4 py-3 rounded-2xl border-2 border-epa-indigo/15 bg-white text-epa-ink font-medium focus:border-epa-indigo focus:outline-none transition-colors"
+                  >
+                    <option value="">Select a program</option>
+                    <option value="Playgroup">Playgroup (1.8 – 2.5 yrs)</option>
+                    <option value="Nursery">Nursery (2.5 – 3.5 yrs)</option>
+                    <option value="Junior KG">Junior KG (3.5 – 4.5 yrs)</option>
+                    <option value="Senior KG">Senior KG (4.5 – 5.5 yrs)</option>
+                  </select>
+                  <div id="child-program-error" class="form-error">
+                    <span role="img" aria-label="Error">⚠</span> Please select a program for your child.
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <label for="parent-message" class="block text-sm font-bold text-epa-indigo mb-1">Message or Preferred Visit Day</label>
+                <span id="parent-message-hint" class="block text-xs text-epa-muted mb-1.5">Optional notes about your child’s age or questions</span>
+                <textarea
+                  id="parent-message"
+                  name="message"
+                  rows="3"
+                  aria-describedby="parent-message-hint"
+                  placeholder="We would love to visit this Friday morning..."
+                  class="form-control w-full px-4 py-3 rounded-2xl border-2 border-epa-indigo/15 bg-white text-epa-ink placeholder:text-epa-muted/60 font-medium focus:border-epa-indigo focus:outline-none transition-colors resize-none"
+                ></textarea>
+              </div>
+
+              <div class="pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <button
+                  type="submit"
+                  class="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-epa-indigo text-white font-display font-semibold text-base shadow-glowIndigo hover:bg-epa-royal hover:-translate-y-0.5 transition-all"
+                >
+                  <span>Submit Enquiry</span>
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                  </svg>
+                </button>
+                <p class="text-xs text-epa-muted font-semibold">
+                  We respect your privacy — zero spam.
+                </p>
+              </div>
+            </form>
+
+            <!-- Client-Side Preview Confirmation Panel -->
+            <div id="inquiry-success" hidden class="mt-6 rounded-2xl bg-epa-greenLight border border-epa-green/30 p-5 text-epa-ink" role="status" aria-live="polite">
+              <div class="flex items-start gap-3">
+                <span class="w-10 h-10 rounded-full bg-epa-green text-white flex items-center justify-center shrink-0" aria-hidden="true">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 6L9 17l-5-5"/>
+                  </svg>
+                </span>
+                <div>
+                  <h4 class="font-display text-lg font-bold text-epa-indigo">Thank you! Enquiry preview received.</h4>
+                  <p id="inquiry-success-text" class="text-sm text-epa-muted mt-0.5">
+                    Our admissions team will reach out shortly to confirm your campus visit. (Mockup preview — no data was transmitted.)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       13. DEEP INDIGO FOOTER
+       ============================================================ -->
+  <footer class="bg-epa-deep text-white/85 relative overflow-hidden">
+    <svg aria-hidden="true" class="wave-divider text-epa-cream -mb-px" viewBox="0 0 1440 64" preserveAspectRatio="none">
+      <path fill="currentColor" d="M0,0 L1440,0 L1440,26 C1180,68 900,8 620,40 C340,70 140,18 0,36 Z"/>
+    </svg>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+
+        <!-- Brand summary -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-2xl bg-white p-0.5 overflow-hidden shrink-0">
+              <img src="assets/logo.jpg" alt="Enlighten Pramartis Academy crest" class="w-full h-full object-contain" />
+            </div>
+            <div>
+              <span class="block font-display text-lg font-bold text-white leading-tight">Enlighten Pramartis</span>
+              <span class="block text-[11px] font-bold uppercase tracking-[0.14em] text-epa-sun">Academy · ESTD 2012</span>
+            </div>
+          </div>
+          <p class="text-sm text-white/75 leading-relaxed">
+            Dedicated to nurturing confident, kind, and curious early learners through joyful play and caring mentorship.
+          </p>
+          <p class="text-xs font-extrabold uppercase tracking-[0.14em] text-epa-sky">
+            Knowledge · Power · Success
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <nav aria-label="Footer Quick Links">
+          <h3 class="font-display text-base font-bold text-white mb-4">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-epa-sun transition-colors">Home</a></li>
+            <li><a href="#why-epa" class="hover:text-epa-sun transition-colors">About EPA</a></li>
+            <li><a href="#activities" class="hover:text-epa-sun transition-colors">Activities &amp; Play</a></li>
+            <li><a href="#gallery" class="hover:text-epa-sun transition-colors">Photo Gallery</a></li>
+            <li><a href="#updates" class="hover:text-epa-sun transition-colors">Events &amp; Notices</a></li>
+          </ul>
+        </nav>
+
+        <!-- Programs -->
+        <div>
+          <h3 class="font-display text-base font-bold text-white mb-4">Programs</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#programs" class="hover:text-epa-sun transition-colors">Playgroup (1.8 – 2.5 yrs)</a></li>
+            <li><a href="#programs" class="hover:text-epa-sun transition-colors">Nursery (2.5 – 3.5 yrs)</a></li>
+            <li><a href="#programs" class="hover:text-epa-sun transition-colors">Junior KG (3.5 – 4.5 yrs)</a></li>
+            <li><a href="#programs" class="hover:text-epa-sun transition-colors">Senior KG (4.5 – 5.5 yrs)</a></li>
+          </ul>
+        </div>
+
+        <!-- Connect -->
+        <div>
+          <h3 class="font-display text-base font-bold text-white mb-4">Connect With Us</h3>
+          <p class="text-sm text-white/75 mb-4">
+            Placeholder contact details for client approval. Ready to connect your official phone, address, WhatsApp &amp; social links.
+          </p>
+          <div class="flex items-center gap-2.5">
+            <a href="#inquiry" aria-label="Facebook (placeholder)" class="w-10 h-10 rounded-full bg-white/10 hover:bg-epa-sky text-white flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.33-.04-1.56-.14-2.86-.14-2.72 0-4.64 1.66-4.64 4.7V9.5H7v4h3V22h4v-8.5z"/></svg>
+            </a>
+            <a href="#inquiry" aria-label="Instagram (placeholder)" class="w-10 h-10 rounded-full bg-white/10 hover:bg-epa-coral text-white flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#inquiry" aria-label="YouTube (placeholder)" class="w-10 h-10 rounded-full bg-white/10 hover:bg-epa-orange text-white flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.8 8.001a2.75 2.75 0 00-1.94-1.95C18.14 5.5 12 5.5 12 5.5s-6.14 0-7.86.55A2.75 2.75 0 002.2 8C1.75 9.72 1.75 12 1.75 12s0 2.28.45 4a2.75 2.75 0 001.94 1.95c1.72.55 7.86.55 7.86.55s6.14 0 7.86-.55A2.75 2.75 0 0021.8 16c.45-1.72.45-4 .45-4s0-2.28-.45-4zM10 15V9l5.2 3L10 15z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/65">
+        <p>© 2026 Enlighten Pramartis Academy (EPA). All rights reserved.</p>
+        <p class="px-3 py-1 rounded-full bg-white/8 text-white/85 font-semibold">
+          Homepage Design Mockup · Prepared for Client Approval
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       NATIVE MODAL <dialog> PHOTO LIGHTBOX (closedby="any" + fallback)
+       ============================================================ -->
+  <dialog
+    id="gallery-lightbox"
+    closedby="any"
+    aria-labelledby="lightbox-caption"
+    class="lightbox-dialog m-auto w-[min(94dvw,56rem)] max-h-[92dvh] rounded-3xl bg-epa-deep text-white p-0 border border-white/15 shadow-2xl overflow-hidden"
+  >
+    <div class="flex items-center justify-between px-5 py-3.5 border-b border-white/10">
+      <h2 id="lightbox-caption" class="font-display text-base sm:text-lg font-semibold truncate pr-3">Photo</h2>
+      <div class="flex items-center gap-2 shrink-0">
+        <span id="lightbox-count" class="text-xs font-bold text-white/75 mr-1">1 / 5</span>
+        <form method="dialog">
+          <button
+            type="submit"
+            autofocus
+            aria-label="Close photo preview"
+            class="w-9 h-9 rounded-full bg-white/12 hover:bg-epa-orange text-white flex items-center justify-center transition-colors"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="relative bg-black/40 flex items-center justify-center min-h-[260px]">
+      <img id="lightbox-img" src="" alt="" class="w-full max-h-[72dvh] object-contain" />
+      <button
+        type="button"
+        id="lightbox-prev"
+        aria-label="Previous photo"
+        class="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-epa-deep/75 hover:bg-epa-sun hover:text-epa-deep text-white border border-white/25 flex items-center justify-center transition-colors"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M15 18l-6-6 6-6"/>
+        </svg>
+      </button>
+      <button
+        type="button"
+        id="lightbox-next"
+        aria-label="Next photo"
+        class="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-epa-deep/75 hover:bg-epa-sun hover:text-epa-deep text-white border border-white/25 flex items-center justify-center transition-colors"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 18l6-6-6-6"/>
+        </svg>
+      </button>
+    </div>
+  </dialog>
+
+  <!-- Shared polite live region for accessible form validation announcements -->
+  <div id="live-announcer" aria-live="polite" class="visually-hidden"></div>
+
+  <!-- ============================================================
+       INTERACTIVE VANILLA JAVASCRIPT
+       ============================================================ -->
+  <script>
+    (() => {
+      // 1. Progressive Popover polyfill for older browsers (feature-detected)
+      if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
+        const s = document.createElement('script');
+        s.src = 'https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js';
+        s.type = 'module';
+        document.head.appendChild(s);
+      }
+
+      // 2. Responsive single-tree navbar measurement (inline vs popover)
+      const header = document.getElementById('site-header');
+      const inner = header.querySelector('.header-inner');
+      const siteMenu = document.getElementById('site-menu');
+      let lastCollapsedWidth = 0;
+
+      const updateHeaderLayout = () => {
+        const width = header.clientWidth;
+        if (!header.classList.contains('is-wide') && width <= lastCollapsedWidth) {
+          return;
+        }
+        const wasOpen = siteMenu.matches(':popover-open');
+        header.classList.add('is-measuring');
+        header.classList.add('is-wide');
+        siteMenu.removeAttribute('popover');
+
+        const fitsInline = inner.scrollWidth <= inner.clientWidth + 1;
+        if (!fitsInline) {
+          header.classList.remove('is-wide');
+          siteMenu.setAttribute('popover', 'auto');
+          lastCollapsedWidth = width;
+          if (wasOpen && siteMenu.showPopover) {
+            try { siteMenu.showPopover(); } catch {}
+          }
+        } else {
+          lastCollapsedWidth = 0;
+        }
+
+        requestAnimationFrame(() => header.classList.remove('is-measuring'));
+      };
+
+      const ro = new ResizeObserver(updateHeaderLayout);
+      ro.observe(header);
+      ro.observe(siteMenu);
+      window.addEventListener('load', updateHeaderLayout, { once: true });
+
+      // Close mobile popover menu smoothly when clicking an in-page link
+      siteMenu.addEventListener('click', (e) => {
+        const link = e.target.closest('a[href^="#"]');
+        if (link && !header.classList.contains('is-wide') && siteMenu.matches(':popover-open')) {
+          try { siteMenu.hidePopover(); } catch {}
+        }
+      });
+
+      // 2b. Procedural Brusha-Inspired Illustrated Meadow Scene (exact 1424×457 frame)
+      const meadowEl = document.getElementById('brusha-meadow');
+      const FRAME_W = 1424;
+      const FRAME_H = 457;
+      const pct = (v, of) => `${((v / of) * 100).toFixed(4)}%`;
+
+      const roundLeaf = (len, half) =>
+        `M0 0 C ${half * 1.25} ${-len * 0.2} ${half * 1.1} ${-len * 0.95} 0 ${-len} C ${-half * 1.1} ${-len * 0.95} ${-half * 1.25} ${-len * 0.2} 0 0 Z`;
+
+      const lanceLeaf = (len, half) =>
+        `M0 0 C ${half} ${-len * 0.22} ${half * 0.8} ${-len * 0.7} 0 ${-len} C ${-half * 0.8} ${-len * 0.7} ${-half} ${-len * 0.22} 0 0 Z`;
+
+      const lanceHalf = (len, half) =>
+        `M0 0 C ${half} ${-len * 0.22} ${half * 0.8} ${-len * 0.7} 0 ${-len} Z`;
+
+      const petalPath = (len, half) =>
+        `M0 0 C ${half} ${-len * 0.3} ${half} ${-len * 0.85} 0 ${-len} C ${-half} ${-len * 0.85} ${-half} ${-len * 0.3} 0 0 Z`;
+
+      const daisyMarkup = (cx, cy, petals, len, half, core, fill = '#ffffff', stroke = '#e6e3da') => {
+        const ps = Array.from({ length: petals }, (_, i) =>
+          `<path d="${petalPath(len, half)}" transform="rotate(${(360 / petals) * i + 12})" fill="${fill}" stroke="${stroke}" stroke-width="1.4"/>`
+        ).join('');
+        return `<g transform="translate(${cx} ${cy})">${ps}<circle r="${core}" fill="#fec108"/><circle r="${core * 0.45}" cx="${-core * 0.2}" cy="${-core * 0.2}" fill="#fed659"/></g>`;
+      };
+
+      const swayAttrs = (amp, seed) => {
+        const a = seed % 2 ? amp : -amp;
+        const b = -a;
+        const dur = (2 + (seed % 5) * 0.7).toFixed(2);
+        const delay = (-((seed % 4) * 0.45)).toFixed(2);
+        return `class="lm-sway" style="--sway-a:${a}deg;--sway-b:${b}deg;--sway-dur:${dur}s;--sway-delay:${delay}s;"`;
+      };
+
+      const TONES = {
+        dark: { fill: '#28633c', light: '#336f45', vein: '#6f9f6a' },
+        mid: { fill: '#428458', light: '#4f9466', vein: '#8fbb84' }
+      };
+
+      const blueHills = [
+        { id: 'lm-w-le', clip: 'M-720 457 L -720 300 C -560 286, -380 298, -240 290 C -180 270, -80 258, -10 276 C 50 292, 100 318, 120 360 L 130 457 Z', x0: -720, x1: 130, y0: 258, y1: 457 },
+        { id: 'lm-w-l', clip: 'M92 457 C 96 360, 128 282, 196 258 C 236 244, 268 262, 300 250 C 352 230, 392 214, 446 228 C 508 244, 548 290, 556 352 C 562 400, 560 430, 560 457 Z', x0: 92, x1: 560, y0: 214, y1: 457 },
+        { id: 'lm-w-r', clip: 'M700 457 C 706 360, 760 300, 840 284 C 900 272, 950 262, 1010 250 C 1060 240, 1100 238, 1140 238 C 1200 236, 1300 220, 1350 226 C 1400 232, 1424 250, 1440 262 L 2140 262 L 2140 457 Z', x0: 700, x1: 2140, y0: 220, y1: 457 },
+        { id: 'lm-w-re', clip: 'M1288 457 C 1292 380, 1330 330, 1384 322 C 1404 320, 1418 324, 1424 328 L 2140 330 V457 Z', x0: 1288, x1: 2140, y0: 320, y1: 457 }
+      ];
+
+      const wavePath = (x, y, cycles) => {
+        const P = 80;
+        return `M${x} ${y} q ${P / 4} -5 ${P / 2} 0 ` + Array.from({ length: cycles * 2 - 1 }, () => `t ${P / 2} 0`).join(' ');
+      };
+
+      const svgGroundBack = `<svg viewBox="0 0 1424 457" class="block w-full h-auto overflow-visible">
+        <path d="M-720 457 L -720 300 C -560 286, -380 298, -240 290 C -180 270, -80 258, -10 276 C 50 292, 100 318, 120 360 L 130 457 Z" fill="#7fc9f0"/>
+        <path d="M-200 300 C -150 282, -80 278, -30 290 C -70 306, -140 312, -200 300 Z" fill="#b6daed"/>
+        <path d="M-720 457 L -720 392 C -560 380, -400 374, -260 384 C -200 362, -160 352, -110 352 C -40 350, 30 380, 70 457 Z" fill="#2f6b44"/>
+        <path d="M-190 392 C -150 372, -96 370, -60 386 C -100 402, -150 404, -190 392 Z" fill="#4f9466"/>
+        <path d="M92 457 C 96 360, 128 282, 196 258 C 236 244, 268 262, 300 250 C 352 230, 392 214, 446 228 C 508 244, 548 290, 556 352 C 562 400, 560 430, 560 457 Z" fill="#7fc9f0"/>
+        <path d="M300 252 C 352 232, 400 220, 450 232 C 470 250, 446 280, 404 286 C 360 292, 316 280, 300 252 Z" fill="#b6daed"/>
+        <path d="M120 360 C 140 320, 190 300, 230 316 C 250 340, 220 372, 180 380 C 150 386, 124 380, 120 360 Z" fill="#b6daed" opacity="0.8"/>
+        <path d="M470 300 C 500 296, 534 318, 546 352 C 520 362, 486 350, 470 300 Z" fill="#5fb3ea" opacity="0.45"/>
+        <path d="M-40 352 C -30 300, 10 270, 50 282 C 80 292, 84 330, 60 350 C 30 368, -10 366, -40 352 Z" fill="#7fc9f0"/>
+        <path d="M700 457 C 706 360, 760 300, 840 284 C 900 272, 950 262, 1010 250 C 1060 240, 1100 238, 1140 238 C 1200 236, 1300 220, 1350 226 C 1400 232, 1424 250, 1440 262 L 2140 262 L 2140 457 Z" fill="#7fc9f0"/>
+        <path d="M1090 250 C 1140 232, 1210 236, 1250 250 C 1210 266, 1140 268, 1090 250 Z" fill="#b6daed"/>
+        <path d="M1290 238 C 1330 226, 1380 230, 1410 244 C 1374 254, 1326 252, 1290 238 Z" fill="#b6daed" opacity="0.8"/>
+        <path d="M880 300 C 910 282, 950 276, 980 284 C 950 300, 914 308, 880 300 Z" fill="#b6daed" opacity="0.8"/>
+        <path d="M760 360 C 780 330, 810 318, 834 326 C 814 348, 786 362, 760 360 Z" fill="#5fb3ea" opacity="0.45"/>
+        <path d="M1288 457 C 1292 380, 1330 330, 1384 322 C 1404 320, 1418 324, 1424 328 L 2140 330 V457 Z" fill="#7fc9f0"/>
+        <path d="M1330 300 C 1334 252, 1372 222, 1424 218 L 2140 216 V 336 L 1330 336 Z" fill="#b6daed"/>
+      </svg>`;
+
+      const svgWaves = `<svg viewBox="0 0 1424 457" class="block w-full h-auto overflow-visible">
+        ${blueHills.map(({ id, clip, x0, x1, y0, y1 }) => {
+          const rows = Array.from({ length: Math.floor((y1 - y0) / 30) }, (_, i) => y0 + 18 + i * 30);
+          const start = x0 - 160;
+          const cycles = Math.ceil((x1 - start) / 80) + 2;
+          return `<clipPath id="${id}"><path d="${clip}"/></clipPath><g clip-path="url(#${id})" fill="none" stroke="#dcf1fc" stroke-width="2.4" stroke-linecap="round" opacity="0.6">
+            ${rows.map((y, i) => `<path class="${i % 2 ? 'lm-wave-b' : 'lm-wave-a'}" style="--wave-dur:${5 + (i % 3) * 1.5}s;" d="${wavePath(start + (i % 2) * 40, y, cycles)}"/>`).join('')}
+          </g>`;
+        }).join('')}
+      </svg>`;
+
+      const cornerLeavesData = [
+        { x: -150, y: 470, angle: -18, len: 170, half: 46, fill: '#428458', vein: '#8fbb84' },
+        { x: -70, y: 470, angle: 8, len: 196, half: 50, fill: '#28633c', vein: '#6f9f6a' },
+        { x: -10, y: 470, angle: 34, len: 150, half: 44, fill: '#428458', vein: '#8fbb84' },
+        { x: 176, y: 470, angle: -34, len: 132, half: 50, fill: '#28633c', vein: '#4f9466' },
+        { x: 250, y: 470, angle: 18, len: 124, half: 48, fill: '#2f6b44', vein: '#6f9f6a' },
+        { x: 120, y: 470, angle: -70, len: 96, half: 40, fill: '#2f6b44', vein: '#6f9f6a' },
+        { x: 1352, y: 470, angle: -28, len: 120, half: 48, fill: '#28633c', vein: '#4f9466' },
+        { x: 1420, y: 470, angle: 22, len: 116, half: 46, fill: '#2f6b44', vein: '#6f9f6a' }
+      ];
+
+      const svgGroundFront = `<svg viewBox="0 0 1424 457" class="block w-full h-auto overflow-visible">
+        <g id="centre-rock">
+          <path d="M420 457 C 424 378, 470 302, 560 280 C 620 266, 720 264, 792 280 C 872 300, 914 372, 922 457 Z" fill="#eedfcd"/>
+          <path d="M486 326 C 540 296, 630 282, 724 286 C 650 304, 566 318, 486 326 Z" fill="#f6ecde"/>
+          <path d="M860 360 C 884 390, 900 420, 906 452" fill="none" stroke="#dccbb3" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+          <g fill="#dccbb3" opacity="0.7">
+            <circle cx="560" cy="420" r="2.2"/><circle cx="610" cy="398" r="1.8"/><circle cx="680" cy="432" r="2.4"/><circle cx="742" cy="404" r="1.6"/>
+            <circle cx="800" cy="436" r="2"/><circle cx="716" cy="330" r="1.8"/><circle cx="600" cy="350" r="2"/><circle cx="800" cy="340" r="1.6"/>
+          </g>
+        </g>
+        <g id="front-bushes">
+          <path d="M128 457 C 132 412, 176 372, 232 368 C 270 366, 296 384, 320 380 C 360 372, 420 368, 460 396 C 484 414, 490 440, 488 457 Z" fill="#2f6b44"/>
+          <path d="M180 400 C 216 382, 268 384, 296 404 C 260 418, 210 418, 180 400 Z" fill="#4f9466"/>
+          <path d="M1290 457 C 1296 420, 1330 392, 1376 388 C 1400 386, 1416 390, 1424 394 L 2140 396 V457 Z" fill="#2f6b44"/>
+          <path d="M1318 420 C 1346 404, 1388 402, 1414 414 C 1390 428, 1346 432, 1318 420 Z" fill="#4f9466"/>
+          <path d="M1150 457 C 1168 418, 1218 400, 1268 406 C 1300 412, 1312 438, 1314 457 Z" fill="#28633c"/>
+        </g>
+        <g>${cornerLeavesData.map((l, i) => `
+          <g transform="translate(${l.x} ${l.y}) rotate(${l.angle})">
+            <g ${swayAttrs(2.4, i + 3)}>
+              <g class="lm-leaf-hover">
+                <path d="${roundLeaf(l.len, l.half)}" fill="${l.fill}"/>
+                <g fill="none" stroke="${l.vein}" stroke-width="2" stroke-linecap="round">
+                  <path d="M0 -4 L0 ${-l.len * 0.9}"/>
+                  <path d="M0 ${-l.len * 0.35} L ${l.half * 0.6} ${-l.len * 0.55} M0 ${-l.len * 0.35} L ${-l.half * 0.6} ${-l.len * 0.55}"/>
+                  <path d="M0 ${-l.len * 0.6} L ${l.half * 0.5} ${-l.len * 0.78} M0 ${-l.len * 0.6} L ${-l.half * 0.5} ${-l.len * 0.78}"/>
+                </g>
+              </g>
+            </g>
+          </g>`).join('')}
+        </g>
+      </svg>`;
+
+      const svgYellowCircle = `<svg viewBox="0 0 104 104" class="block w-full h-auto overflow-visible">
+        <g class="lm-bloom-hover">
+          <path d="M52 3 C 80 2, 102 24, 101 53 C 100 80, 78 102, 50 101 C 23 100, 2 78, 3 51 C 4 24, 25 4, 52 3 Z" fill="#fec430"/>
+          <path d="M20 30 C 30 14, 52 8, 70 12 C 52 18, 34 26, 20 30 Z" fill="#fdd15f"/>
+        </g>
+      </svg>`;
+
+      const svgStar = `<svg viewBox="0 0 66 64" class="block w-full h-auto overflow-visible">
+        <g class="lm-star-float"><g class="lm-bloom-hover">
+          <path d="M33 2 L41.5 22.5 L63 24 L46.5 38.5 L52 61 L33 49 L13.5 61.5 L19.5 38.5 L3 24.5 L24.5 22 Z" fill="#fec405" stroke-linejoin="round" stroke="#fec405" stroke-width="3"/>
+          <path d="M33 10 L38 23.5 L33 40 Z" fill="#fed659"/>
+        </g></g>
+      </svg>`;
+
+      const makeLeavesCluster = (seedBase) => {
+        const leaves = [
+          { x: 46, y: 304, angle: -40, len: 128, half: 22, tone: 'dark' },
+          { x: 66, y: 304, angle: -16, len: 176, half: 26, tone: 'mid' },
+          { x: 92, y: 304, angle: -28, len: 150, half: 24, tone: 'dark' },
+          { x: 116, y: 304, angle: -3, len: 262, half: 34, tone: 'dark' },
+          { x: 142, y: 304, angle: 12, len: 206, half: 32, tone: 'mid' },
+          { x: 200, y: 304, angle: 26, len: 150, half: 24, tone: 'dark' },
+          { x: 176, y: 112, angle: 36, len: 112, half: 20, tone: 'dark' },
+          { x: 182, y: 140, angle: 64, len: 104, half: 19, tone: 'mid' },
+          { x: 232, y: 304, angle: -14, len: 96, half: 20, tone: 'mid' },
+          { x: 262, y: 304, angle: 34, len: 98, half: 20, tone: 'dark' }
+        ];
+        return `<svg viewBox="0 0 300 304" class="block w-full h-auto overflow-visible">
+          <g ${swayAttrs(2.2, seedBase)}>
+            <path d="M168 304 C 168 240, 172 180, 178 120" fill="none" stroke="#28633c" stroke-width="4" stroke-linecap="round"/>
+            ${leaves.map((l, i) => {
+              const t = TONES[l.tone];
+              return `<g transform="translate(${l.x} ${l.y}) rotate(${l.angle})"><g ${swayAttrs(3.5, i + seedBase)}><g class="lm-leaf-hover">
+                <path d="${lanceLeaf(l.len, l.half)}" fill="${t.fill}"/><path d="${lanceHalf(l.len, l.half)}" fill="${t.light}"/>
+                <path d="M0 0 L0 ${-l.len * 0.9}" stroke="${t.vein}" stroke-width="1.5" stroke-linecap="round"/>
+              </g></g></g>`;
+            }).join('')}
+          </g>
+        </svg>`;
+      };
+
+      const svgCenterLeaves = `<svg viewBox="0 0 160 207" class="block w-full h-auto overflow-visible">
+        <g ${swayAttrs(2.5, 4)}>
+          ${[
+            { x: 40, y: 207, angle: -6, len: 168, half: 30, tone: 'mid' },
+            { x: 58, y: 207, angle: 14, len: 120, half: 24, tone: 'dark' },
+            { x: 118, y: 207, angle: 22, len: 104, half: 24, tone: 'dark' },
+            { x: 128, y: 207, angle: -18, len: 84, half: 20, tone: 'mid' }
+          ].map((l, i) => {
+            const t = TONES[l.tone];
+            return `<g transform="translate(${l.x} ${l.y}) rotate(${l.angle})"><g ${swayAttrs(3.8, i + 2)}><g class="lm-leaf-hover">
+              <path d="${lanceLeaf(l.len, l.half)}" fill="${t.fill}"/><path d="${lanceHalf(l.len, l.half)}" fill="${t.light}"/>
+              <path d="M0 0 L0 ${-l.len * 0.9}" stroke="${t.vein}" stroke-width="1.5" stroke-linecap="round"/>
+            </g></g></g>`;
+          }).join('')}
+        </g>
+      </svg>`;
+
+      const svgRightPlant = `<svg viewBox="0 0 150 452" class="block w-full h-auto overflow-visible">
+        <g ${swayAttrs(2.2, 7)}>
+          <path d="M100 452 C 96 330, 90 200, 86 90" fill="none" stroke="#28633c" stroke-width="4.5" stroke-linecap="round"/>
+          ${[
+            { x: 86, y: 96, angle: -10, len: 96, half: 26, tone: 'dark' },
+            { x: 98, y: 122, angle: 34, len: 98, half: 25, tone: 'mid' },
+            { x: 82, y: 190, angle: -38, len: 102, half: 27, tone: 'mid' },
+            { x: 96, y: 212, angle: 44, len: 100, half: 26, tone: 'dark' },
+            { x: 82, y: 280, angle: -50, len: 96, half: 25, tone: 'dark' },
+            { x: 98, y: 302, angle: 50, len: 90, half: 24, tone: 'mid' },
+            { x: 86, y: 362, angle: -60, len: 80, half: 22, tone: 'mid' }
+          ].map((l, i) => {
+            const t = TONES[l.tone];
+            return `<g transform="translate(${l.x} ${l.y}) rotate(${l.angle})"><g ${swayAttrs(3.5, i + 5)}><g class="lm-leaf-hover">
+              <path d="${lanceLeaf(l.len, l.half)}" fill="${t.fill}"/><path d="${lanceHalf(l.len, l.half)}" fill="${t.light}"/>
+              <path d="M0 0 L0 ${-l.len * 0.9}" stroke="${t.vein}" stroke-width="1.5" stroke-linecap="round"/>
+            </g></g></g>`;
+          }).join('')}
+          <g fill="#f8c630"><circle cx="126" cy="402" r="5"/><circle cx="138" cy="396" r="4"/><circle cx="144" cy="410" r="4.5"/></g>
+        </g>
+      </svg>`;
+
+      const svgBirdTrail = `<svg viewBox="0 0 206 96" fill="none" class="block w-full h-auto overflow-visible">
+        <path d="M2 46 C 30 30, 60 14, 92 8 C 118 4, 128 14, 108 22 C 84 32, 82 46, 110 40 C 140 34, 132 54, 112 58 C 96 62, 108 72, 136 68 C 168 64, 196 66, 200 80 C 202 90, 190 93, 186 85" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>`;
+
+      const svgBird = `<svg viewBox="0 0 190 168" class="block w-full h-auto overflow-visible">
+        <g class="lm-bird-flight"><g class="lm-bird-group">
+          <g class="lm-bird-tail">
+            <path d="M100 112 C 130 110, 160 104, 186 108 C 172 116, 162 120, 154 124 C 168 132, 174 140, 176 148 C 158 146, 146 142, 138 140 C 142 150, 140 160, 136 168 C 120 152, 108 134, 100 112 Z" fill="#3a98e8"/>
+            <path d="M120 120 L 170 112 M122 128 L 160 140 M118 132 L 134 158" stroke="#2e86d6" stroke-width="1.5" opacity="0.7"/>
+          </g>
+          <ellipse cx="94" cy="98" rx="52" ry="30" transform="rotate(-12 94 98)" fill="#57acfa"/>
+          <path d="M50 104 C 70 122, 104 128, 130 116 C 108 136, 70 132, 50 104 Z" fill="#8cc4fb"/>
+          <g class="lm-bird-wing">
+            <path d="M70 80 C 80 50, 110 20, 160 4 C 150 20, 150 30, 142 38 C 160 34, 172 36, 178 40 C 162 52, 152 58, 142 64 C 152 66, 158 72, 160 76 C 130 88, 100 92, 70 80 Z" fill="#68b2f8"/>
+            <path d="M84 74 L 150 14 M96 80 L 166 42 M108 84 L 152 72" stroke="#3a98e8" stroke-width="1.5" opacity="0.7"/>
+          </g>
+          <circle cx="48" cy="80" r="25" fill="#57acfa"/>
+          <path d="M26 75 L 1 85 L 26 91 Z" fill="#fd744a"/>
+          <circle cx="42" cy="74" r="3.2" fill="#141414"/>
+        </g></g>
+      </svg>`;
+
+      const makeGrass = () => {
+        const greens = ['#28633c', '#428458', '#2f6b44', '#4f9466'];
+        const blade = (x, h, lean, w) =>
+          `M${x - w} 457 C ${x - w * 0.4} ${457 - h * 0.5}, ${x + lean * 0.6} ${457 - h * 0.85}, ${x + lean} ${457 - h} C ${x + lean * 0.4} ${457 - h * 0.6}, ${x + w * 0.6} ${457 - h * 0.3}, ${x + w} 457 Z`;
+        const blades = Array.from({ length: 120 }, (_, i) => {
+          const x = 440 + i * 14 + ((i * 7) % 5);
+          const wobble = [0, 14, -8, 20, -4, 10, -12][i % 7];
+          const h = x < 930 ? 44 + wobble * 0.6 : 62 + wobble;
+          const lean = [-10, 8, -4, 12, -7, 5, -12, 9][i % 8];
+          return { x, h, lean, w: (x < 820 ? 7 : 5) + (i % 3), fill: greens[i % 4] };
+        });
+        let clumps = '';
+        for (let c = 0; c < Math.ceil(blades.length / 6); c++) {
+          const slice = blades.slice(c * 6, c * 6 + 6);
+          clumps += `<g ${swayAttrs(2.4, c + 20)}>${slice.map((b) => `<path d="${blade(b.x, b.h, b.lean, b.w)}" fill="${b.fill}"/>`).join('')}</g>`;
+        }
+        return `<svg viewBox="430 310 1710 147" class="block w-full h-auto overflow-visible">
+          <path d="M432 457 C 436 432, 460 422, 500 420 C 640 416, 800 416, 920 414 C 1000 414, 1300 410, 2140 412 L 2140 457 Z" fill="#2f6b44"/>
+          ${clumps}
+        </svg>`;
+      };
+
+      const makePinkFlower = (seed) => {
+        const back = [-78, -54, -30, -8, 14, 36, 58, 80].map((angle, i) => {
+          const len = [56, 70, 80, 84, 84, 78, 68, 54][i];
+          const fill = i % 2 ? '#fd8b70' : '#fd9d82';
+          const p = `M0 0 C 22 ${-len * 0.25} 20 ${-len} 0 ${-len} C -20 ${-len} -22 ${-len * 0.25} 0 0 Z`;
+          return `<g transform="rotate(${angle})"><path d="${p}" fill="${fill}"/><path d="M0 -8 L0 ${-len * 0.82}" stroke="#f2705a" stroke-width="1.3" opacity="0.55"/></g>`;
+        }).join('');
+        const front = [-56, -24, 6, 34, 62].map((angle, i) => {
+          const len = [44, 54, 58, 52, 42][i];
+          const fill = i % 2 ? '#fcaf93' : '#fdbba0';
+          const p = `M0 0 C 20 ${-len * 0.25} 19 ${-len} 0 ${-len} C -19 ${-len} -20 ${-len * 0.25} 0 0 Z`;
+          return `<g transform="rotate(${angle})"><path d="${p}" fill="${fill}"/><path d="M0 -6 L0 ${-len * 0.78}" stroke="#f58e76" stroke-width="1.2" opacity="0.6"/></g>`;
+        }).join('');
+        return `<svg viewBox="0 0 142 160" class="block w-full h-auto overflow-visible">
+          <g ${swayAttrs(4.2, seed)}>
+            <path d="M70 110 C 70 130, 72 146, 74 160" fill="none" stroke="#28633c" stroke-width="4" stroke-linecap="round"/>
+            <g class="lm-bloom-hover">
+              <g transform="translate(71 108)">${back}</g>
+              <g transform="translate(71 110)">${front}</g>
+            </g>
+            <path d="M70 126 C 50 110, 20 108, 6 118 C 22 136, 52 140, 70 126 Z" fill="#428458"/>
+            <path d="M72 128 C 92 112, 124 110, 138 120 C 122 138, 92 142, 72 128 Z" fill="#2f6b44"/>
+          </g>
+        </svg>`;
+      };
+
+      const makeWhiteFlowers = (seed) => `<svg viewBox="0 0 164 210" class="block w-full h-auto overflow-visible">
+        <g ${swayAttrs(3, seed)}>
+          <path d="M107 70 C 104 120, 98 160, 94 210 M37 128 C 40 160, 46 186, 50 210" fill="none" stroke="#2f6b44" stroke-width="4" stroke-linecap="round"/>
+          <path d="M100 150 C 116 130, 140 128, 150 134 C 138 150, 116 156, 100 150 Z" fill="#428458"/>
+          <path d="M44 176 C 30 160, 12 158, 4 164 C 14 178, 32 182, 44 176 Z" fill="#28633c"/>
+          <g class="lm-bloom-hover">${daisyMarkup(107, 56, 6, 48, 20, 11)}</g>
+          <g class="lm-bloom-hover">${daisyMarkup(37, 116, 5, 30, 13, 7)}</g>
+        </g>
+      </svg>`;
+
+      const svgSmallFlowers = `<svg viewBox="0 0 190 61" class="block w-full h-auto overflow-visible">
+        <g ${swayAttrs(4, 8)}>
+          <path d="M32 46 C 32 52, 33 57, 34 61" fill="none" stroke="#2f6b44" stroke-width="3" stroke-linecap="round"/>
+          <path d="M33 56 C 24 50, 14 50, 10 54 C 16 59, 26 60, 33 56 Z" fill="#428458"/>
+          <g class="lm-bloom-hover">${daisyMarkup(32, 38, 5, 17, 8, 5)}</g>
+        </g>
+        <g ${swayAttrs(4, 9)}>
+          <path d="M154 44 C 155 51, 155 56, 156 61" fill="none" stroke="#2f6b44" stroke-width="3" stroke-linecap="round"/>
+          <path d="M155 54 C 164 47, 175 47, 180 51 C 173 57, 162 58, 155 54 Z" fill="#2f6b44"/>
+          <g class="lm-bloom-hover">${daisyMarkup(154, 36, 6, 15, 7, 4.5, '#fd9d82', 'none')}</g>
+        </g>
+      </svg>`;
+
+      const svgMeadowFlowers = `<svg viewBox="-240 0 1904 457" class="block w-full h-auto overflow-visible">
+        ${[
+          { x: -97, y: 376, p: 5, len: 14, half: 7, fill: '#fff', stroke: '#e6e3da', core: 4, s: 10 },
+          { x: -28, y: 431, p: 6, len: 11, half: 5.5, fill: '#fec430', stroke: 'none', core: 3.5, s: 11 },
+          { x: 548, y: 418, p: 6, len: 12, half: 6, fill: '#fd9d82', stroke: 'none', core: 3.8, s: 16 },
+          { x: 618, y: 424, p: 5, len: 13, half: 6.5, fill: '#fff', stroke: '#e6e3da', core: 4, s: 17 },
+          { x: 822, y: 408, p: 6, len: 17, half: 8, fill: '#fd9d82', stroke: 'none', core: 5, s: 12 },
+          { x: 1224, y: 417, p: 5, len: 18, half: 8.5, fill: '#fff', stroke: '#e6e3da', core: 5.5, s: 13 },
+          { x: 1456, y: 282, p: 5, len: 22, half: 10, fill: '#c39cf0', stroke: 'none', core: 6, s: 14 },
+          { x: 1489, y: 411, p: 6, len: 14, half: 6.5, fill: '#fd9d82', stroke: 'none', core: 4, s: 15 }
+        ].map((f) => `<g ${swayAttrs(4, f.s)}>
+          <path d="M${f.x} ${f.y + 4} C ${f.x - 1} ${f.y + (457 - f.y) * 0.4}, ${f.x + 2} ${f.y + (457 - f.y) * 0.7}, ${f.x + 1} 457" fill="none" stroke="#2f6b44" stroke-width="3" stroke-linecap="round"/>
+          <g class="lm-bloom-hover">${daisyMarkup(f.x, f.y, f.p, f.len, f.half, f.core, f.fill, f.stroke)}</g>
+        </g>`).join('')}
+      </svg>`;
+
+      const spikeOuter = [104, 92, 108, 96, 102, 90, 106, 98, 94];
+      const sunPoints = Array.from({ length: 18 }, (_, i) => {
+        const angle = (i / 18) * Math.PI * 2 - Math.PI / 2;
+        const r = i % 2 === 0 ? spikeOuter[i / 2] : 54;
+        return `${(118 + Math.cos(angle) * r).toFixed(1)},${(96 + Math.sin(angle) * r).toFixed(1)}`;
+      }).join(' ');
+      const svgSun = `<svg viewBox="0 0 232 196" class="block w-full h-auto overflow-visible">
+        <g class="lm-sun-hover">
+          <g class="lm-sun-rays"><polygon points="${sunPoints}" fill="#fec405" stroke="#fec405" stroke-width="4" stroke-linejoin="round"/></g>
+          <circle cx="118" cy="96" r="58" fill="#fec405"/>
+          <path d="M78 70 C 90 50, 118 42, 140 48 C 116 54, 96 62, 78 70 Z" fill="#fed659"/>
+          <g id="lm-sun-eyes" fill="#141414">
+            <ellipse cx="102" cy="106" rx="6.5" ry="13"/>
+            <ellipse cx="132" cy="106" rx="6.5" ry="13"/>
+          </g>
+        </g>
+      </svg>`;
+
+      const svgEyeCard = `<svg viewBox="0 0 200 176" class="block w-full h-auto overflow-visible">
+        <g class="lm-eye-card-group">
+          <rect x="6" y="14" width="188" height="162" rx="3" fill="#f8ede0"/>
+          <rect x="6" y="14" width="188" height="162" rx="3" fill="none" stroke="#ece0cf" stroke-width="1.5"/>
+          <rect x="16" y="2" width="30" height="42" rx="2" fill="#fdd15f" opacity="0.92" transform="rotate(-14 31 23)"/>
+          <g fill="none" stroke="#141414" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M56 60 C 80 44, 118 42, 146 56" stroke-width="6"/>
+            <path d="M50 104 C 80 122, 124 122, 152 102" stroke-width="2.5"/>
+            <g class="lm-eye-open">
+              <path d="M46 104 C 72 74, 124 70, 156 100" stroke-width="4"/>
+              <circle cx="104" cy="98" r="18" fill="#141414" stroke="none"/>
+              <circle cx="110" cy="92" r="4" fill="#f8ede0" stroke="none"/>
+            </g>
+            <g stroke-width="2.2">
+              <path d="M64 114 L 58 126"/><path d="M78 119 L 74 132"/><path d="M94 121 L 92 134"/>
+              <path d="M110 121 L 111 134"/><path d="M126 118 L 129 130"/><path d="M140 112 L 145 123"/>
+            </g>
+          </g>
+        </g>
+      </svg>`;
+
+      // Taped Cream Paper Polaroid featuring real EPA students (cross-fades on hover like Brusha's sweater swap!)
+      const photoCutout = `
+        <a href="#gallery" class="lm-photo-card group block relative bg-[#f8ede0] p-2.5 pb-6 sm:p-3 sm:pb-7 rounded-[4px] shadow-[0_18px_36px_-14px_rgba(18,18,18,0.32)] border border-[#e6d7c3]" aria-label="View EPA classroom gallery">
+          <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 w-14 h-6 bg-[#fdd15f]/90 -rotate-3 rounded-[2px] shadow-sm" aria-hidden="true"></span>
+          <div class="relative aspect-[4/3] w-full overflow-hidden rounded-[2px] bg-white">
+            <img src="assets/flowers-day-1.jpg" alt="EPA students smiling with flower pot paintings" fetchpriority="high" width="1200" height="800" class="w-full h-full object-cover object-top" />
+            <img src="assets/class-group-1.jpg" alt="" width="1200" height="800" class="lm-photo-hover absolute inset-0 w-full h-full object-cover object-top" />
+          </div>
+          <span class="block text-center mt-2 font-heroSans font-semibold text-[#121212] text-[clamp(8px,0.78cqw,12px)] tracking-wide">
+            Flowers Day · Hover to peek!
+          </span>
+        </a>`;
+
+      const layers = [
+        { x: 0, y: 0, w: 1424, html: svgGroundBack, cls: 'lm-piece lm-piece-wide', delay: 0.25, yFrom: 34 },
+        { x: 0, y: 0, w: 1424, html: svgWaves, cls: '', delay: 0.30, yFrom: 24 },
+        { x: 0, y: 0, w: 1424, html: svgGroundFront, cls: 'lm-piece lm-piece-wide lm-touchable', delay: 0.34, yFrom: 34 },
+        { x: 1206, y: 96, w: 104, html: svgYellowCircle, cls: 'lm-piece lm-touchable', delay: 0.38, yFrom: 40 },
+        { x: 1144, y: 56, w: 66, html: svgStar, cls: 'lm-piece lm-touchable', minor: true, delay: 0.62, yFrom: 18 },
+        { x: 180, y: 156, w: 300, html: makeLeavesCluster(1), cls: 'lm-piece lm-touchable', delay: 0.42, yFrom: 40 },
+        { x: 728, y: 250, w: 160, html: svgCenterLeaves, cls: 'lm-piece lm-touchable', delay: 0.46, yFrom: 40 },
+        { x: 982, y: 110, w: 206, html: svgBirdTrail, cls: 'lm-piece', minor: true, delay: 0.66, yFrom: 16 },
+        { x: 866, y: 50, w: 190, html: svgBird, cls: 'lm-piece lm-touchable', delay: 0.60, yFrom: 18 },
+        { x: 536, y: 108, w: 290, html: photoCutout, cls: '', delay: 0.50, yFrom: 38 },
+        { x: 430, y: 310, w: 1710, html: makeGrass(), cls: 'lm-piece lm-piece-wide', delay: 0.40, yFrom: 30 },
+        { x: 653, y: 318, w: 142, html: makePinkFlower(6), cls: 'lm-piece lm-touchable', delay: 0.48, yFrom: 34 },
+        { x: 766, y: 316, w: 164, html: makeWhiteFlowers(2), cls: 'lm-piece lm-touchable', delay: 0.52, yFrom: 34 },
+        { x: 1276, y: -4, w: 150, html: svgRightPlant, cls: 'lm-piece lm-touchable', delay: 0.44, yFrom: 40 },
+        { x: 1000, y: 146, w: 300, html: makeLeavesCluster(11), cls: 'lm-piece lm-touchable', flip: true, delay: 0.48, yFrom: 40 },
+        { x: 1078, y: 258, w: 150, html: makeWhiteFlowers(14), cls: 'lm-piece lm-touchable', delay: 0.54, yFrom: 34 },
+        { x: 1186, y: 302, w: 132, html: makePinkFlower(15), cls: 'lm-piece lm-touchable', delay: 0.56, yFrom: 34 },
+        { x: -240, y: 0, w: 1904, html: svgMeadowFlowers, cls: 'lm-piece lm-touchable', delay: 0.58, yFrom: 30 },
+        { x: -24, y: 160, w: 248, html: svgSun, cls: 'lm-piece lm-touchable', delay: 0.28, yFrom: -190, dur: 1.15 },
+        { x: 12, y: 304, w: 184, html: svgEyeCard, cls: 'lm-piece lm-touchable', rotate: -11, delay: 0.56, yFrom: 32 },
+        { x: 260, y: 252, w: 164, html: makeWhiteFlowers(4), cls: 'lm-piece lm-touchable', delay: 0.50, yFrom: 34 },
+        { x: 210, y: 396, w: 190, html: svgSmallFlowers, cls: 'lm-piece lm-touchable', delay: 0.54, yFrom: 28 },
+        { x: 402, y: 306, w: 142, html: makePinkFlower(19), cls: 'lm-piece lm-touchable', delay: 0.52, yFrom: 34 }
+      ];
+
+      meadowEl.innerHTML = layers.map((l) => `
+        <div class="lm-enter absolute ${l.minor ? 'hidden sm:block' : ''}"
+             style="left:${pct(l.x, FRAME_W)};top:${pct(l.y, FRAME_H)};width:${pct(l.w, FRAME_W)};rotate:${l.rotate ?? 0}deg;${l.flip ? 'transform:scaleX(-1);' : ''}--lm-delay:${l.delay}s;--lm-y:${l.yFrom}px;--lm-dur:${l.dur ?? 0.78}s;">
+          <div class="${l.cls}">${l.html}</div>
+        </div>
+      `).join('');
+
+      // 2c. Cursor-tracking sun eyes (smooth overdamped lerp, mouse/trackpad only)
+      const heroSec = document.getElementById('brusha-hero');
+      const sunEyes = document.getElementById('lm-sun-eyes');
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+      if (heroSec && sunEyes && !reduceMotion && canHover) {
+        let tx = 0, ty = 0, cx = 0, cy = 0, raf = 0;
+        const step = () => {
+          cx += (tx - cx) * 0.14;
+          cy += (ty - cy) * 0.14;
+          sunEyes.style.transform = `translate(${cx.toFixed(2)}px, ${cy.toFixed(2)}px)`;
+          if (Math.abs(tx - cx) > 0.04 || Math.abs(ty - cy) > 0.04) {
+            raf = requestAnimationFrame(step);
+          } else {
+            raf = 0;
+          }
+        };
+        const schedule = () => { if (!raf) raf = requestAnimationFrame(step); };
+        heroSec.addEventListener('pointermove', (e) => {
+          if (e.pointerType !== 'mouse') return;
+          const r = heroSec.getBoundingClientRect();
+          const nx = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1));
+          const ny = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height) * 2 - 1));
+          tx = nx * 7;
+          ty = ny * 4;
+          schedule();
+        }, { passive: true });
+        heroSec.addEventListener('pointerleave', () => {
+          tx = 0; ty = 0;
+          schedule();
+        });
+      }
+
+      // Pause meadow idle animations while scrolled off-screen or tab hidden
+      let onScreen = true;
+      const syncLoops = () => meadowEl.classList.toggle('is-paused', !onScreen || document.hidden);
+      if ('IntersectionObserver' in window) {
+        const heroObs = new IntersectionObserver(([entry]) => {
+          onScreen = entry.isIntersecting;
+          syncLoops();
+        });
+        heroObs.observe(heroSec);
+      }
+      document.addEventListener('visibilitychange', syncLoops);
+
+      // 3. Notice Board Switcher
+      const notices = [
+        {
+          title: 'Admissions Open for Academic Session 2026–27',
+          desc: 'Limited seats available for Playgroup, Nursery, Junior KG, and Senior KG. Book a guided morning visit with our educators.'
+        },
+        {
+          title: 'Flowers Day Celebration & Creative Art Showcase',
+          desc: 'Our little learners explored nature and colors through joyful handmade flower-pot paintings displayed across campus.'
+        },
+        {
+          title: 'Saturday Parent Walkthroughs — Meet Our Educators',
+          desc: 'Visit between 9:30 AM and 12:30 PM to explore our bright classrooms, safety routines, and activity-led curriculum.'
+        }
+      ];
+      let noticeIdx = 0;
+      const nTitle = document.getElementById('notice-title');
+      const nDesc = document.getElementById('notice-desc');
+      const nCounter = document.getElementById('notice-counter');
+      const renderNotice = () => {
+        nTitle.textContent = notices[noticeIdx].title;
+        nDesc.textContent = notices[noticeIdx].desc;
+        nCounter.textContent = `Highlight ${noticeIdx + 1} of ${notices.length}`;
+      };
+      document.getElementById('notice-prev').addEventListener('click', () => {
+        noticeIdx = (noticeIdx - 1 + notices.length) % notices.length;
+        renderNotice();
+      });
+      document.getElementById('notice-next').addEventListener('click', () => {
+        noticeIdx = (noticeIdx + 1) % notices.length;
+        renderNotice();
+      });
+
+      // 3b. Interactive Early Years Pastel Arch Program Showcase (updates detail strip & pre-fills inquiry form)
+      (() => {
+        const programsData = {
+          playgroup: {
+            title: 'Playgroup',
+            value: 'Playgroup',
+            meta: '1.8 – 2.5 yrs · 9:00 AM – 11:30 AM',
+            desc: 'Sensory exploration, music, rhythm, gross-motor play, and warm social settling in a home-like classroom.',
+            color: '#F9D4D5'
+          },
+          nursery: {
+            title: 'Nursery',
+            value: 'Nursery',
+            meta: '2.5 – 3.5 yrs · 9:00 AM – 12:30 PM',
+            desc: 'Spoken English, phonics games, finger & fork painting, shapes, colors, and joyful storytelling circles.',
+            color: '#D1E5E6'
+          },
+          'junior-kg': {
+            title: 'Junior KG',
+            value: 'Junior KG',
+            meta: '3.5 – 4.5 yrs · 8:45 AM – 12:45 PM',
+            desc: 'Pre-reading, early numeracy, creative worksheets, nature walks, sharing habits, and expressive communication.',
+            color: '#EAE1DA'
+          },
+          'senior-kg': {
+            title: 'Senior KG',
+            value: 'Senior KG',
+            meta: '4.5 – 5.5 yrs · 8:45 AM – 1:15 PM',
+            desc: 'Confident reading, foundational math, handwriting readiness, stage speaking, and teamwork for primary school.',
+            color: '#FDEACC'
+          }
+        };
+
+        const buttons = document.querySelectorAll('.arch-card[data-program]');
+        const titleEl = document.getElementById('program-detail-title');
+        const metaEl = document.getElementById('program-detail-meta');
+        const descEl = document.getElementById('program-detail-desc');
+        const dotEl = document.getElementById('program-dot');
+        const ctaEl = document.getElementById('program-detail-cta');
+        const selectEl = document.getElementById('child-program');
+        if (!buttons.length || !titleEl) return;
+
+        let activeKey = 'playgroup';
+        const activate = (key) => {
+          const data = programsData[key];
+          if (!data) return;
+          activeKey = key;
+          buttons.forEach((btn) => {
+            btn.setAttribute('aria-pressed', String(btn.dataset.program === key));
+          });
+          titleEl.textContent = data.title;
+          metaEl.textContent = data.meta;
+          descEl.textContent = data.desc;
+          dotEl.style.backgroundColor = data.color;
+          ctaEl.querySelector('span').textContent = `Enquire for ${data.title}`;
+        };
+
+        buttons.forEach((btn) => {
+          btn.addEventListener('click', () => activate(btn.dataset.program));
+          btn.addEventListener('mouseenter', () => activate(btn.dataset.program));
+          btn.addEventListener('focus', () => activate(btn.dataset.program));
+        });
+
+        ctaEl.addEventListener('click', () => {
+          if (selectEl && programsData[activeKey]) {
+            selectEl.value = programsData[activeKey].value;
+          }
+        });
+      })();
+
+      // 4. Activity Category Filter Tabs
+      const tabs = document.querySelectorAll('.activity-tab');
+      const cards = document.querySelectorAll('.activity-card');
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const filter = tab.dataset.filter;
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-pressed', String(active));
+            t.classList.toggle('bg-epa-sun', active);
+            t.classList.toggle('text-epa-deep', active);
+            t.classList.toggle('bg-white/10', !active);
+            t.classList.toggle('text-white', !active);
+          });
+          cards.forEach((card) => {
+            const match = filter === 'all' || card.dataset.category === filter;
+            card.hidden = !match;
+          });
+        });
+      });
+
+      // 5. Hanging Polaroid Line Carousel + Native <dialog> Lightbox (with closedby="any" fallback)
+      const galleryItems = [
+        { src: 'assets/flowers-day-1.jpg', title: 'Flowers Day Celebration', caption: 'Little artists proudly showcasing their flower-pot paintings.' },
+        { src: 'assets/craft-teacher-1.jpg', title: 'Fork Painting Studio', caption: 'Hands-on sensory art guided with gentle teacher care.' },
+        { src: 'assets/class-group-1.jpg', title: 'Proud Art Showcase', caption: 'Bright smiles and handmade craft folders from our nursery group.' },
+        { src: 'assets/teacher-smile.jpg', title: 'Creative Circle Time', caption: 'Learning colors and teamwork around our bright green table.' },
+        { src: 'assets/flowers-day-2.jpg', title: 'Blossom Smiles', caption: 'Celebrating nature, color, and joyful classroom friendships.' },
+        { src: 'assets/teacher-group.jpg', title: 'Caring Mentors', caption: 'Warm bonds that make school feel like a happy second home.' },
+        { src: 'assets/table-activity.jpg', title: 'Scrapbook Discovery', caption: 'Small-group curiosity, sharing, and fine motor fun.' },
+        { src: 'assets/teacher-talk.jpg', title: 'Kind Conversations', caption: 'Encouraging every child’s voice with patience and joy.' }
+      ];
+
+      const lightbox = document.getElementById('gallery-lightbox');
+      const lbImg = document.getElementById('lightbox-img');
+      const lbCaption = document.getElementById('lightbox-caption');
+      const lbCount = document.getElementById('lightbox-count');
+      let lbIdx = 0;
+
+      const showPhoto = (idx) => {
+        lbIdx = (idx + galleryItems.length) % galleryItems.length;
+        const item = galleryItems[lbIdx];
+        lbImg.src = item.src;
+        lbImg.alt = item.title + ' — ' + item.caption;
+        lbCaption.textContent = item.title;
+        lbCount.textContent = `${lbIdx + 1} / ${galleryItems.length}`;
+      };
+
+      document.getElementById('lightbox-prev').addEventListener('click', () => showPhoto(lbIdx - 1));
+      document.getElementById('lightbox-next').addEventListener('click', () => showPhoto(lbIdx + 1));
+
+      lightbox.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft') showPhoto(lbIdx - 1);
+        if (e.key === 'ArrowRight') showPhoto(lbIdx + 1);
+      });
+
+      // Fallback light-dismiss for browsers without closedby="any" (e.g., older Safari)
+      if (!('closedBy' in HTMLDialogElement.prototype)) {
+        let pressedOutside = false;
+        const isOutside = (e) => {
+          const r = lightbox.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        lightbox.addEventListener('pointerdown', (e) => { pressedOutside = isOutside(e); });
+        lightbox.addEventListener('pointerup', (e) => {
+          if (pressedOutside && isOutside(e)) lightbox.close();
+        });
+      }
+
+      // Polaroid Line Carousel Engine (faithful vanilla JS port of polaroid-line-carousel.tsx)
+      (() => {
+        const root = document.getElementById('polaroid-carousel');
+        const track = document.getElementById('pl-track');
+        const pathEl = document.getElementById('pl-string-path');
+        const capEl = document.getElementById('pl-cap');
+        const idxEl = document.getElementById('pl-idx');
+        const totalEl = document.getElementById('pl-total');
+        const liveEl = document.getElementById('pl-live');
+        if (!root || !track || !pathEl) return;
+
+        const n = galleryItems.length;
+        const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+        const pad2 = (num) => (num < 10 ? '0' + num : String(num));
+        const stringY = (x, w, y0, sag) => {
+          const t = clamp(x / w, 0, 1);
+          return y0 + 4 * sag * t * (1 - t);
+        };
+        const springStep = (x, v, target, dt, k = 70) => {
+          const c = 2 * Math.sqrt(k);
+          const nv = v + (k * (target - x) - c * v) * dt;
+          return [x + nv * dt, nv];
+        };
+        const swingStep = (a, w, lineVel, dt, gain) => {
+          const nw = w + (-38 * a - 4.2 * w + lineVel * 0.0034 * gain) * dt;
+          return [clamp(a + nw * dt, -0.6, 0.6), nw];
+        };
+        const nearestAt = (off, spacing) => clamp(Math.round(off / spacing), 0, Math.max(0, n - 1));
+
+        totalEl.textContent = pad2(n);
+
+        // Build Polaroid cards
+        track.innerHTML = galleryItems.map((sl, i) => `
+          <div class="pl-card" data-i="${i}" data-on="${i === 0 ? '1' : '0'}" ${i === 0 ? '' : 'aria-hidden="true"'}>
+            <div class="pl-print">
+              <div class="pl-shot">
+                <img src="${sl.src}" alt="${sl.title} — ${sl.caption}" loading="lazy" width="1200" height="800" draggable="false" />
+              </div>
+              <div class="pl-note">${sl.title}</div>
+            </div>
+            <div class="pl-peg" aria-hidden="true"></div>
+          </div>
+        `).join('');
+
+        const cardEls = Array.from(track.querySelectorAll('.pl-card'));
+        const SAG = 44;
+        const SWING = 1;
+        const AUTOPLAY = 4500;
+        const CARD_WIDTH = 290;
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        let w = root.clientWidth || 1200;
+        let h = root.clientHeight || 560;
+        let cw = CARD_WIDTH;
+        let spacing = cw * 1.1;
+
+        const sim = { off: 0, vel: 0, target: 0, a: new Array(n).fill(0), w: new Array(n).fill(0) };
+        let drag = null;
+        let active = 0;
+        let lastTouch = 0;
+
+        const goTo = (i) => {
+          sim.target = clamp(i, 0, n - 1) * spacing;
+        };
+
+        const syncCaption = (i) => {
+          const sl = galleryItems[i];
+          if (!sl) return;
+          cardEls.forEach((el, idx) => {
+            const on = idx === i;
+            el.setAttribute('data-on', on ? '1' : '0');
+            if (on) el.removeAttribute('aria-hidden');
+            else el.setAttribute('aria-hidden', 'true');
+          });
+          // Retrigger slide-up caption animation cleanly
+          capEl.innerHTML = `<span class="pl-title">${sl.title}</span><span class="pl-sub">${sl.caption}</span>`;
+          idxEl.textContent = pad2(i + 1);
+          liveEl.textContent = `Print ${i + 1} of ${n}: ${sl.title}`;
+        };
+
+        const measure = () => {
+          const r = root.getBoundingClientRect();
+          w = r.width || 1200;
+          h = r.height || 560;
+          cw = Math.round(Math.max(175, Math.min(CARD_WIDTH, w * 0.44, h * 0.50)));
+          spacing = cw * 1.1;
+          root.style.setProperty('--pl-cw', `${cw}px`);
+          sim.target = active * spacing;
+          sim.off = active * spacing;
+        };
+        measure();
+        if ('ResizeObserver' in window) {
+          new ResizeObserver(measure).observe(root);
+        } else {
+          window.addEventListener('resize', measure);
+        }
+
+        let visible = true;
+        let raf = 0;
+        let prev = performance.now();
+
+        const frame = (now) => {
+          raf = 0;
+          if (!visible) return;
+          const dt = Math.min(0.033, (now - prev) / 1000);
+          prev = now;
+          const y0 = Math.max(30, h * 0.12);
+          let lineVel;
+          if (drag && drag.moved) {
+            lineVel = drag.v * 1000;
+          } else {
+            const before = sim.off;
+            [sim.off, sim.vel] = springStep(sim.off, sim.vel, sim.target, dt);
+            lineVel = -(sim.off - before) / Math.max(dt, 1e-3);
+          }
+          const g = reduce ? 0 : SWING;
+          const near = nearestAt(sim.off, spacing);
+          for (let i = 0; i < n; i++) {
+            const el = cardEls[i];
+            const x = w / 2 + i * spacing - sim.off;
+            if (x < -cw * 1.6 || x > w + cw * 1.6) {
+              el.style.visibility = 'hidden';
+              continue;
+            }
+            el.style.visibility = 'visible';
+            let a = sim.a[i] || 0;
+            let av = sim.w[i] || 0;
+            [a, av] = swingStep(a, av, lineVel, dt, g);
+            if (g) a += Math.sin(now / 1300 + i * 1.7) * 0.0009 * g;
+            sim.a[i] = a;
+            sim.w[i] = av;
+            const y = stringY(x, w, y0, SAG) - 6;
+            el.style.transform = `translate(${(x - cw / 2).toFixed(1)}px,${y.toFixed(1)}px) rotate(${a.toFixed(4)}rad)`;
+            el.style.zIndex = String(i === near ? n + 1 : n - Math.abs(i - near));
+          }
+          pathEl.setAttribute('d', `M0 ${y0} Q${w / 2} ${y0 + 2 * SAG} ${w} ${y0}`);
+          if (near !== active) {
+            active = near;
+            syncCaption(active);
+          }
+          raf = requestAnimationFrame(frame);
+        };
+
+        if ('IntersectionObserver' in window) {
+          new IntersectionObserver(([e]) => {
+            visible = e.isIntersecting;
+            if (visible && !raf) {
+              prev = performance.now();
+              raf = requestAnimationFrame(frame);
+            }
+          }, { rootMargin: '60px' }).observe(root);
+        }
+        raf = requestAnimationFrame(frame);
+
+        // Autoplay (pauses during drag, interaction, or hidden tab)
+        window.setInterval(() => {
+          if (document.hidden || !visible || drag || performance.now() - lastTouch < AUTOPLAY) return;
+          goTo(active >= n - 1 ? 0 : active + 1);
+        }, AUTOPLAY);
+
+        // Pointer drag & flick inertia
+        root.addEventListener('pointerdown', (e) => {
+          if (e.target.closest('.pl-bar')) return;
+          lastTouch = performance.now();
+          drag = { x: e.clientX, off: sim.off, lx: e.clientX, lt: e.timeStamp, v: 0, moved: false };
+        });
+
+        root.addEventListener('pointermove', (e) => {
+          if (!drag) return;
+          const dx = e.clientX - drag.x;
+          if (!drag.moved && Math.abs(dx) > 5) {
+            drag.moved = true;
+            root.setAttribute('data-drag', '1');
+            try { root.setPointerCapture(e.pointerId); } catch {}
+          }
+          if (!drag.moved) return;
+          const dt = Math.max(1, e.timeStamp - drag.lt);
+          drag.v = 0.7 * ((e.clientX - drag.lx) / dt) + 0.3 * drag.v;
+          drag.lx = e.clientX;
+          drag.lt = e.timeStamp;
+          const max = (n - 1) * spacing;
+          let off = drag.off - dx;
+          if (off < 0) off *= 0.35;
+          if (off > max) off = max + (off - max) * 0.35;
+          sim.off = off;
+        });
+
+        const endDrag = (e) => {
+          const d = drag;
+          drag = null;
+          lastTouch = performance.now();
+          if (!d) return;
+          if (d.moved) {
+            root.setAttribute('data-drag', '0');
+            sim.vel = -d.v * 1000;
+            goTo(nearestAt(sim.off - d.v * 180, spacing));
+            return;
+          }
+          const card = e.target.closest('[data-i]');
+          if (card) {
+            const idx = Number(card.getAttribute('data-i'));
+            if (idx === active) {
+              showPhoto(idx);
+              lightbox.showModal();
+            } else {
+              goTo(idx);
+            }
+          }
+        };
+        root.addEventListener('pointerup', endDrag);
+        root.addEventListener('pointercancel', endDrag);
+
+        const stepDir = (dir) => {
+          lastTouch = performance.now();
+          goTo(clamp(active + dir, 0, n - 1));
+        };
+
+        document.getElementById('pl-prev-btn').addEventListener('click', () => stepDir(-1));
+        document.getElementById('pl-next-btn').addEventListener('click', () => stepDir(1));
+        document.getElementById('pl-expand-btn').addEventListener('click', () => {
+          showPhoto(active);
+          lightbox.showModal();
+        });
+
+        root.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowRight') stepDir(1);
+          else if (e.key === 'ArrowLeft') stepDir(-1);
+          else if (e.key === 'Enter' || e.key === ' ') {
+            if (e.target === root) {
+              showPhoto(active);
+              lightbox.showModal();
+            } else return;
+          } else return;
+          e.preventDefault();
+        });
+      })();
+
+      // 6. Testimonials Carousel
+      const testimonials = [
+        {
+          quote: '“My daughter wakes up excited every morning to go to EPA! The teachers are so affectionate and patient, and watching her proudly bring home her fork-painted flower craft melted our hearts.”',
+          author: 'Priya Mukherjee',
+          role: 'Parent of Nursery Student · Sample Review',
+          initials: 'PM',
+          color: 'bg-epa-sun text-epa-deep'
+        },
+        {
+          quote: '“What sets Enlighten Pramartis Academy apart is the personal care. Every child gets individual attention, celebrations are joyful and meaningful, and our son’s confidence has blossomed.”',
+          author: 'Rohan & Sneha Das',
+          role: 'Parents of Junior KG Student · Sample Review',
+          initials: 'RD',
+          color: 'bg-epa-sky text-white'
+        },
+        {
+          quote: '“Clean classrooms, caring faculty, and regular updates give us complete peace of mind as working parents. Truly a happy second home for our little one.”',
+          author: 'Ankita Chatterjee',
+          role: 'Parent of Playgroup Student · Sample Review',
+          initials: 'AC',
+          color: 'bg-epa-green text-white'
+        }
+      ];
+      let tIdx = 0;
+      const tQuote = document.getElementById('testi-quote');
+      const tAuthor = document.getElementById('testi-author');
+      const tRole = document.getElementById('testi-role');
+      const tAvatar = document.getElementById('testi-avatar');
+      const tIndicator = document.getElementById('testi-indicator');
+
+      const renderTestimonial = () => {
+        const item = testimonials[tIdx];
+        tQuote.textContent = item.quote;
+        tAuthor.textContent = item.author;
+        tRole.textContent = item.role;
+        tAvatar.textContent = item.initials;
+        tAvatar.className = `w-12 h-12 rounded-2xl font-display text-lg font-bold flex items-center justify-center ${item.color}`;
+        tIndicator.textContent = `${tIdx + 1} / ${testimonials.length}`;
+      };
+      document.getElementById('testi-prev').addEventListener('click', () => {
+        tIdx = (tIdx - 1 + testimonials.length) % testimonials.length;
+        renderTestimonial();
+      });
+      document.getElementById('testi-next').addEventListener('click', () => {
+        tIdx = (tIdx + 1) % testimonials.length;
+        renderTestimonial();
+      });
+
+      // 7. Accessible Form Validation (:user-invalid + aria-invalid sync + live region)
+      const form = document.getElementById('inquiry-form');
+      const successBox = document.getElementById('inquiry-success');
+      const successText = document.getElementById('inquiry-success-text');
+      const announcer = document.getElementById('live-announcer');
+      const dirtyState = new WeakMap();
+      const flagged = new WeakSet();
+      const announced = new WeakSet();
+      let announceTimer;
+
+      const linkError = (el, shown) => {
+        const errorId = el.dataset.error;
+        if (!errorId) return;
+        const ids = (el.getAttribute('aria-describedby') || '').split(/\s+/).filter((id) => id && id !== errorId);
+        if (shown) ids.push(errorId);
+        if (ids.length) el.setAttribute('aria-describedby', ids.join(' '));
+        else el.removeAttribute('aria-describedby');
+      };
+
+      const syncFieldAria = (el, shouldAnnounce = false) => {
+        if (!el.matches?.('input, select, textarea')) return;
+        const supportsUserInvalid = CSS.supports('selector(:user-invalid)');
+        const isInvalid = supportsUserInvalid ? el.matches(':user-invalid') : el.classList.contains('user-invalid-fallback');
+        if (isInvalid) {
+          if (shouldAnnounce && !announced.has(el) && el.dataset.error) {
+            const errEl = document.getElementById(el.dataset.error);
+            if (errEl) {
+              clearTimeout(announceTimer);
+              announcer.textContent = '';
+              announceTimer = setTimeout(() => { announcer.textContent = errEl.textContent.trim(); }, 350);
+              announced.add(el);
+            }
+          }
+          el.setAttribute('aria-invalid', 'true');
+          linkError(el, true);
+          flagged.add(el);
+        } else if (flagged.has(el) || el.getAttribute('aria-invalid') !== 'true') {
+          el.setAttribute('aria-invalid', 'false');
+          linkError(el, false);
+          flagged.delete(el);
+          announced.delete(el);
+        }
+      };
+
+      form.querySelectorAll('input, select, textarea').forEach((el) => syncFieldAria(el));
+
+      const supportsNative = CSS.supports('selector(:user-invalid)');
+
+      const clearFallbackIfValid = (el) => {
+        if (!el.checkValidity) return;
+        if (el.validity.valid) {
+          el.classList.remove('user-invalid-fallback');
+          if (!supportsNative) el.classList.add('user-valid-fallback');
+        } else if (!supportsNative) {
+          el.classList.add('user-invalid-fallback');
+          el.classList.remove('user-valid-fallback');
+        }
+      };
+
+      form.addEventListener('blur', (e) => {
+        const el = e.target;
+        if (!el.checkValidity) return;
+        const s = dirtyState.get(el) || { interacted: false, blurred: false };
+        s.blurred = true;
+        dirtyState.set(el, s);
+        if (s.interacted) clearFallbackIfValid(el);
+        syncFieldAria(el, true);
+      }, true);
+
+      form.addEventListener('input', (e) => {
+        const el = e.target;
+        if (!el.checkValidity) return;
+        const s = dirtyState.get(el) || { interacted: false, blurred: false };
+        s.interacted = true;
+        dirtyState.set(el, s);
+        if (s.blurred) clearFallbackIfValid(el);
+        syncFieldAria(el, false);
+      });
+
+      form.addEventListener('change', (e) => {
+        const el = e.target;
+        if (!el.checkValidity) return;
+        dirtyState.set(el, { interacted: true, blurred: true });
+        clearFallbackIfValid(el);
+        syncFieldAria(el, true);
+      });
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!form.checkValidity()) {
+          let firstInvalid = null;
+          form.querySelectorAll('input, select, textarea').forEach((el) => {
+            if (!el.validity.valid) {
+              if (!firstInvalid) firstInvalid = el;
+              dirtyState.set(el, { interacted: true, blurred: true });
+              el.classList.add('user-invalid-fallback');
+              el.classList.remove('user-valid-fallback');
+              announced.add(el);
+              syncFieldAria(el, false);
+            }
+          });
+          if (firstInvalid) {
+            firstInvalid.focus();
+            if (firstInvalid.dataset.error) {
+              const errEl = document.getElementById(firstInvalid.dataset.error);
+              if (errEl) {
+                clearTimeout(announceTimer);
+                announcer.textContent = errEl.textContent.trim();
+              }
+            }
+          }
+          return;
+        }
+        const name = document.getElementById('parent-name').value.trim();
+        const prog = document.getElementById('child-program').value;
+        successText.textContent = `Thank you, ${name}! Your interest in our ${prog} program has been noted in this preview. (Mockup only — no data was transmitted.)`;
+        successBox.hidden = false;
+        form.reset();
+        form.querySelectorAll('input, select, textarea').forEach((el) => {
+          el.classList.remove('user-invalid-fallback', 'user-valid-fallback');
+          syncFieldAria(el, false);
+        });
+        successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+
+      // 8. Interactive Sticker Pile (vanilla JS port of sticker-pile.tsx with 22 nursery-safe stickers)
+      (() => {
+        const host = document.getElementById('sticker-playground');
+        const layer = document.getElementById('sticker-layer');
+        if (!host || !layer) return;
+
+        const O = 'stroke="#121212" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"';
+        const face = (cx, cy, s = 1) =>
+          `<ellipse cx="${cx - 9 * s}" cy="${cy - 4 * s}" rx="${3.2 * s}" ry="${4.6 * s}" fill="#121212"/><ellipse cx="${cx + 9 * s}" cy="${cy - 4 * s}" rx="${3.2 * s}" ry="${4.6 * s}" fill="#121212"/><path d="M${cx - 12 * s} ${cy + 6 * s} Q${cx} ${cy + 17 * s} ${cx + 12 * s} ${cy + 6 * s}" fill="none" ${O}/>`;
+
+        const stickerArt = {
+          lollipop: `<rect x="46.5" y="52" width="7" height="40" rx="3.5" fill="#fff" ${O}/><circle cx="50" cy="36" r="27" fill="#ff4fa3" ${O}/><path d="M50 36c0-3 4-4 6-2 3 3 1 9-4 10-7 1-12-5-10-12 2-8 12-11 19-6 8 6 8 18 0 24-9 6-23 3-26-8" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>`,
+          banana: `<path d="M26 22C14 56 38 84 80 78c6-1 6-8 0-9-28 1-44-19-42-45z" fill="#ffd84a" ${O}/><path d="M28 36c0 18 12 32 34 37" fill="none" stroke="#e8a92a" stroke-width="3" stroke-linecap="round"/><path d="M27 23l-3-10 11-1 3 11z" fill="#7a5222" ${O}/><path d="M78 70l6 2" ${O}/>`,
+          mushroom: `<path d="M38 56l-3 26c0 7 30 7 30 0l-3-26z" fill="#fff3dc" ${O}/><path d="M12 54c0-34 76-34 76 0 0 5-76 5-76 0z" fill="#ff2d3d" ${O}/><circle cx="32" cy="38" r="6" fill="#fff"/><circle cx="54" cy="30" r="5" fill="#fff"/><circle cx="70" cy="44" r="5.5" fill="#fff"/><circle cx="45" cy="47" r="3.5" fill="#fff"/><ellipse cx="45" cy="68" rx="2" ry="3" fill="#121212"/><ellipse cx="55" cy="68" rx="2" ry="3" fill="#121212"/>`,
+          smiley: `<circle cx="50" cy="50" r="38" fill="#ffd400" ${O}/>${face(50, 50, 1.25)}`,
+          wink: `<circle cx="50" cy="50" r="38" fill="#3c6bff" ${O}/><path d="M32 44q6-6 12 0" fill="none" ${O}/><ellipse cx="62" cy="44" rx="4" ry="5.6" fill="#121212"/><path d="M34 60q16 16 32 0" fill="#fff" ${O}/>`,
+          heart: `<path d="M50 86C20 66 9 47 17 30c8-15 26-14 33 1 7-15 25-16 33-1 8 17-3 36-33 56z" fill="#ff2d55" ${O}/><path d="M28 32c4-5 10-5 13 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`,
+          bolt: `<path d="M59 8L23 56h22l-8 36 40-52H55l10-32z" fill="#ffe14d" ${O}/>`,
+          apple: `<path d="M50 26c-4-10 4-16 12-16" fill="none" stroke="#7a5222" stroke-width="4" stroke-linecap="round"/><path d="M52 24c8-12 22-12 24-2-8 8-18 10-24 2z" fill="#2fd27a" ${O}/><path d="M50 32c-16-14-34-2-32 22 2 22 18 36 32 28 14 8 30-6 32-28 2-24-16-36-32-22z" fill="#ff3b5c" ${O}/><path d="M31 44c2-8 6-12 12-13" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" opacity=".75"/>`,
+          glasses: `<path d="M6 40h88v18c0 8-4 11-11 11H63c-5 0-7-4-9-8l-4-7-4 7c-2 4-4 8-9 8H17c-7 0-11-3-11-11z" fill="#fff" ${O}/><rect x="13" y="45" width="30" height="17" rx="4" fill="#ff2d3d"/><rect x="57" y="45" width="30" height="17" rx="4" fill="#2f6bff"/>`,
+          pencil: `<g transform="rotate(-38 50 50)"><rect x="16" y="38" width="54" height="24" rx="2" fill="#ffd84a" ${O}/><path d="M16 38H8a4 4 0 000 24h8z" fill="#ff6fb5" ${O}/><rect x="16" y="38" width="9" height="24" fill="#e5e7eb" ${O}/><path d="M70 38l22 12-22 12z" fill="#f2c27b" ${O}/><path d="M84 45.6L92 50l-8 4.4z" fill="#121212"/></g>`,
+          book: `<rect x="18" y="16" width="64" height="68" rx="8" fill="#0099dc" ${O}/><path d="M18 70h64v6a8 8 0 01-8 8H26a8 8 0 01-8-8z" fill="#fff" ${O}/><rect x="30" y="28" width="40" height="10" rx="3" fill="#fdb913" ${O}/><path d="M32 48h36M32 58h24" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`,
+          daisy: `${[0, 45, 90, 135, 180, 225, 270, 315].map((r) => `<ellipse cx="50" cy="24" rx="11" ry="18" transform="rotate(${r} 50 50)" fill="#fff" ${O}/>`).join('')}<circle cx="50" cy="50" r="17" fill="#ffd400" ${O}/>${face(50, 50, 0.62)}`,
+          star: `<path d="M50 8l11 25 27 3-20 18 6 27-24-14-24 14 6-27-20-18 27-3z" fill="#ff7ad9" ${O}/>${face(50, 50, 0.7)}`,
+          icepop: `<rect x="44" y="62" width="12" height="30" rx="5" fill="#f2c27b" ${O}/><path d="M28 24a14 14 0 0 1 14-14h16a14 14 0 0 1 14 14v42H28z" fill="#ff3b5c" ${O}/><path d="M37 24v32M50 20v34" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/>`,
+          cherry: `<path d="M50 14c-8 18-20 30-26 48M50 14c4 20 12 34 24 46" fill="none" stroke="#2c8a3a" stroke-width="3.5" stroke-linecap="round"/><path d="M50 14c10-6 22-4 28 4-10 6-20 4-28-4z" fill="#3fd06a" ${O}/><circle cx="26" cy="68" r="17" fill="#e8132f" ${O}/><circle cx="72" cy="66" r="17" fill="#e8132f" ${O}/><circle cx="20" cy="62" r="4" fill="#fff" opacity=".8"/><circle cx="66" cy="60" r="4" fill="#fff" opacity=".8"/>`,
+          eyes: `<ellipse cx="32" cy="50" rx="19" ry="25" fill="#fff" ${O}/><ellipse cx="68" cy="50" rx="19" ry="25" fill="#fff" ${O}/><circle cx="39" cy="55" r="9" fill="#121212"/><circle cx="75" cy="55" r="9" fill="#121212"/><circle cx="42" cy="52" r="2.6" fill="#fff"/><circle cx="78" cy="52" r="2.6" fill="#fff"/>`,
+          crown: `<path d="M14 72L10 30l24 18 16-26 16 26 24-18-4 42z" fill="#fdb913" ${O}/><rect x="14" y="70" width="72" height="12" rx="4" fill="#f15a24" ${O}/><circle cx="34" cy="56" r="4.5" fill="#fff"/><circle cx="50" cy="48" r="5" fill="#0099dc"/><circle cx="66" cy="56" r="4.5" fill="#fff"/>`,
+          planet: `<circle cx="50" cy="50" r="26" fill="#a35bff" ${O}/><path d="M12 62c-6-8 18-22 40-28s46-6 48 4c1 6-9 13-24 19" fill="none" stroke="#121212" stroke-width="10" stroke-linecap="round"/><path d="M12 62c-6-8 18-22 40-28s46-6 48 4c1 6-9 13-24 19" fill="none" stroke="#ff9d2e" stroke-width="5" stroke-linecap="round"/><path d="M76 57c-14 6-40 12-56 9" fill="none" stroke="#121212" stroke-width="10" stroke-linecap="round"/><path d="M76 57c-14 6-40 12-56 9" fill="none" stroke="#ff9d2e" stroke-width="5" stroke-linecap="round"/><circle cx="40" cy="40" r="4" fill="#fff" opacity=".7"/>`,
+          donut: `<circle cx="50" cy="50" r="38" fill="#d99a5b" ${O}/><path d="M16 46c4-20 20-30 34-30 20 0 34 14 34 32-4 6-8 2-12 6s-8 8-14 4-10-2-14 0-10 4-14 0-8-6-14-12z" fill="#ff6fb5" ${O}/><circle cx="50" cy="50" r="11" fill="#d99a5b" ${O}/><path d="M30 30l5 3M64 26l-2 6M72 44l6-2M38 62l-5 3M26 46l6-1M56 66l2 6" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path d="M44 24l4 2M76 56l-4 3" stroke="#3fd0ff" stroke-width="3.5" stroke-linecap="round"/>`,
+          rainbow: `<path d="M11.5 74a38.5 38.5 0 0 1 77 0" fill="none" stroke="#ff2d3d" stroke-width="7"/><path d="M18.5 74a31.5 31.5 0 0 1 63 0" fill="none" stroke="#ff9d2e" stroke-width="7"/><path d="M25.5 74a24.5 24.5 0 0 1 49 0" fill="none" stroke="#ffd400" stroke-width="7"/><path d="M32.5 74a17.5 17.5 0 0 1 35 0" fill="none" stroke="#2fd27a" stroke-width="7"/><path d="M8 74A42 42 0 0 1 92 74H64A14 14 0 0 0 36 74Z" fill="none" ${O}/><path d="M4 78c0-8 8-12 14-8 2-6 12-6 14 2 6 0 8 8 2 10H8c-3 0-4-2-4-4zM62 78c0-8 8-12 14-8 2-6 12-6 14 2 6 0 8 8 2 10H66c-3 0-4-2-4-4z" fill="#fff" ${O}/>`,
+          sparkle: `<path d="M50 6c4 26 18 40 44 44-26 4-40 18-44 44-4-26-18-40-44-44 26-4 40-18 44-44z" fill="#3fd0ff" ${O}/><path d="M50 30c2 10 8 16 18 18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>`,
+          balloon: `<path d="M50 66c0 10-8 14-6 26" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round"/><path d="M50 64l-5 7h10z" fill="#f15a24" ${O}/><ellipse cx="50" cy="36" rx="23" ry="28" fill="#f15a24" ${O}/><path d="M38 22c3-5 8-7 12-6" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" opacity=".75"/>`
+        };
+
+        const makeStickerUrl = (name, lift = 0.6) => {
+          const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 124 124" width="248" height="248"><defs><filter id="cut" x="-25%" y="-25%" width="150%" height="150%"><feMorphology in="SourceAlpha" operator="dilate" radius="5.5" result="edge"/><feFlood flood-color="#ffffff"/><feComposite in2="edge" operator="in" result="border"/><feGaussianBlur in="edge" stdDeviation="${3.5 * lift}"/><feOffset dy="${4 * lift}" result="blur"/><feFlood flood-color="#000000" flood-opacity="${0.42 * lift}"/><feComposite in2="blur" operator="in" result="shadow"/><feMerge><feMergeNode in="shadow"/><feMergeNode in="border"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#cut)">${stickerArt[name]}</g></svg>`;
+          return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+        };
+
+        const faces = Object.keys(stickerArt).map((n) => makeStickerUrl(n, 0.6));
+        const settings = { count: 26, limit: 38, size: 0.96, gravity: 1, bounce: 0.3 };
+        const CONTROL = 'a, button, input, textarea, select, label, [data-pile-ignore]';
+        const STEP = 1 / 120;
+        const BODY = 0.34;
+        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const rand = (n) => {
+          const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
+          return x - Math.floor(x);
+        };
+        const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+
+        const bodies = [];
+        let w = host.clientWidth;
+        let h = host.clientHeight;
+        const unit = () => (w < 640 ? clamp(w * 0.24, 68, 138) : clamp(Math.min(w, h) * 0.19, 84, 152)) * settings.size;
+
+        let deck = [];
+        const draw = () => {
+          if (!deck.length) deck = faces.map((_, i) => i).sort(() => Math.random() - 0.5);
+          return deck.pop();
+        };
+
+        const add = (x, y, vx, vy, born) => {
+          const img = document.createElement('img');
+          img.src = faces[draw()];
+          img.alt = '';
+          img.draggable = false;
+          img.className = 'absolute top-0 left-0 will-change-transform select-none';
+          img.style.opacity = '0';
+          layer.append(img);
+          const k = 0.85 + Math.random() * 0.3;
+          const b = { el: img, x, y, vx, vy, a: (Math.random() - 0.5) * Math.PI, w: (Math.random() - 0.5) * 8, r: unit() * BODY * k, k, born, gone: -1 };
+          bodies.push(b);
+          const live = bodies.filter((o) => o.gone < 0);
+          const cap = w < 640 ? Math.min(settings.limit, 20) : settings.limit;
+          live.slice(0, Math.max(0, live.length - cap)).forEach((o) => (o.gone = born));
+          return b;
+        };
+
+        const seedPile = () => {
+          const now = performance.now();
+          const S = unit();
+          const rain = w < 640 ? Math.round(settings.count * 0.55) : settings.count;
+          for (let i = 0; i < rain; i++) {
+            add(S * 0.5 + rand(i + now * 0.001) * Math.max(40, w - S), -S * (0.5 + rand(i + 30) * 1.1) - i * S * 0.22, (rand(i + 60) - 0.5) * 280, 180, now);
+          }
+          if (reduced) for (let i = 0; i < 650; i++) step(STEP, solids());
+        };
+
+        const solids = () => {
+          const b = host.getBoundingClientRect();
+          const out = [];
+          if (b.width < 640) return out;
+          host.querySelectorAll('[data-pile-solid]').forEach((node) => {
+            const range = document.createRange();
+            range.selectNodeContents(node);
+            for (const r of range.getClientRects()) {
+              if (r.width < 2 || r.height < 2) continue;
+              out.push({ l: r.left - b.left, t: r.top - b.top + r.height * 0.2, r: r.right - b.left, b: r.bottom - b.top - r.height * 0.12 });
+            }
+          });
+          return out;
+        };
+
+        const hand = { x: -9999, y: -9999, vx: 0, vy: 0, t: 0, in: false };
+        let held = null;
+        let press = null;
+
+        const at = (e) => {
+          const b = host.getBoundingClientRect();
+          return [e.clientX - b.left, e.clientY - b.top];
+        };
+
+        const pick = (x, y) => {
+          for (let i = bodies.length - 1; i >= 0; i--) {
+            const b = bodies[i];
+            if (b.gone < 0 && Math.hypot(b.x - x, b.y - y) < b.r * 1.1) return b;
+          }
+          return null;
+        };
+
+        host.addEventListener('pointermove', (e) => {
+          const [x, y] = at(e);
+          const now = performance.now();
+          const dt = Math.max(4, now - hand.t) / 1000;
+          if (hand.in) {
+            hand.vx += ((x - hand.x) / dt - hand.vx) * 0.5;
+            hand.vy += ((y - hand.y) / dt - hand.vy) * 0.5;
+          }
+          hand.x = x;
+          hand.y = y;
+          hand.t = now;
+          hand.in = e.pointerType !== 'touch' || e.buttons > 0;
+        });
+
+        host.addEventListener('pointerdown', (e) => {
+          if (e.button !== 0 || e.target.closest(CONTROL)) return;
+          const [x, y] = at(e);
+          hand.x = x; hand.y = y; hand.vx = 0; hand.vy = 0; hand.in = true; hand.t = performance.now();
+          const b = pick(x, y);
+          press = { x, y };
+          if (!b) return;
+          e.preventDefault();
+          held = { b, id: e.pointerId, dx: b.x - x, dy: b.y - y };
+          try { host.setPointerCapture(e.pointerId); } catch {}
+          layer.append(b.el);
+          bodies.splice(bodies.indexOf(b), 1);
+          bodies.push(b);
+        });
+
+        host.addEventListener('pointerup', (e) => {
+          const [x, y] = at(e);
+          const tap = press && Math.hypot(x - press.x, y - press.y) < 8;
+          if (held && e.pointerId === held.id) {
+            held.b.vx = clamp(hand.vx, -3200, 3200);
+            held.b.vy = clamp(hand.vy, -3200, 3200);
+            held = null;
+          } else if (tap && !e.target.closest(CONTROL)) {
+            add(x + (Math.random() - 0.5) * 20, -unit(), (Math.random() - 0.5) * 140, 280, performance.now());
+          }
+          press = null;
+          if (e.pointerType === 'touch') hand.in = false;
+        });
+
+        host.addEventListener('pointercancel', () => { held = null; press = null; });
+        host.addEventListener('pointerleave', (e) => { if (e.pointerType !== 'touch' || !held) hand.in = false; });
+
+        const resolve = (A, B, nx, ny, d, bv = [0, 0]) => {
+          const mA = A === held?.b ? 0 : 1 / (A.r * A.r);
+          const mB = B && B !== held?.b ? 1 / (B.r * B.r) : 0;
+          if (mA + mB === 0) return;
+          const iA = (mA * 2) / (A.r * A.r);
+          const iB = B ? (mB * 2) / (B.r * B.r) : 0;
+          const push = (d * 0.8) / (mA + mB);
+          A.x -= nx * push * mA; A.y -= ny * push * mA;
+          if (B) { B.x += nx * push * mB; B.y += ny * push * mB; }
+          const rAx = nx * A.r, rAy = ny * A.r;
+          const rBx = B ? -nx * B.r : 0, rBy = B ? -ny * B.r : 0;
+          const vAx = A.vx - A.w * rAy, vAy = A.vy + A.w * rAx;
+          const vBx = (B ? B.vx - B.w * rBy : 0) + bv[0];
+          const vBy = (B ? B.vy + B.w * rBx : 0) + bv[1];
+          const rvx = vBx - vAx, rvy = vBy - vAy;
+          const vn = rvx * nx + rvy * ny;
+          if (vn >= 0) return;
+          const e = Math.abs(vn) < 60 ? 0 : settings.bounce;
+          const jn = (-(1 + e) * vn) / (mA + mB);
+          A.vx -= jn * nx * mA; A.vy -= jn * ny * mA;
+          if (B) { B.vx += jn * nx * mB; B.vy += jn * ny * mB; }
+          const tx = -ny, ty = nx;
+          const vt = rvx * tx + rvy * ty;
+          let jt = -vt / (mA + mB + A.r * A.r * iA + (B ? B.r * B.r * iB : 0));
+          jt = clamp(jt, -jn * 0.35, jn * 0.35);
+          A.vx -= jt * tx * mA; A.vy -= jt * ty * mA;
+          A.w -= (rAx * jt * ty - rAy * jt * tx) * iA;
+          if (B) {
+            B.vx += jt * tx * mB; B.vy += jt * ty * mB;
+            B.w += (rBx * jt * ty - rBy * jt * tx) * iB;
+          }
+        };
+
+        const step = (dt, boxes) => {
+          const g = 2600 * settings.gravity;
+          for (const b of bodies) {
+            if (b.gone >= 0) continue;
+            if (b === held?.b) {
+              b.vx = (hand.x + held.dx - b.x) * 22;
+              b.vy = (hand.y + held.dy - b.y) * 22;
+              b.w *= 0.9;
+            } else {
+              b.vy += g * dt;
+              b.vx *= 0.9995;
+              b.w *= 0.998;
+            }
+            b.x += b.vx * dt;
+            b.y += b.vy * dt;
+            b.a += b.w * dt;
+          }
+          for (let pass = 0; pass < 3; pass++) {
+            for (let i = 0; i < bodies.length; i++) {
+              const A = bodies[i];
+              if (A.gone >= 0) continue;
+              for (let j = i + 1; j < bodies.length; j++) {
+                const B = bodies[j];
+                if (B.gone >= 0) continue;
+                const dx = B.x - A.x, dy = B.y - A.y;
+                const rr = A.r + B.r;
+                if (dx * dx + dy * dy >= rr * rr) continue;
+                const dist = Math.hypot(dx, dy) || 0.01;
+                resolve(A, B, dx / dist, dy / dist, rr - dist);
+              }
+              if (A.y + A.r > h) resolve(A, null, 0, 1, A.y + A.r - h);
+              if (A.x - A.r < 0) resolve(A, null, -1, 0, A.r - A.x);
+              if (A.x + A.r > w) resolve(A, null, 1, 0, A.x + A.r - w);
+              for (const k of boxes) {
+                const cx = clamp(A.x, k.l, k.r), cy = clamp(A.y, k.t, k.b);
+                const dx = cx - A.x, dy = cy - A.y;
+                const d2 = dx * dx + dy * dy;
+                if (d2 >= A.r * A.r) continue;
+                if (d2 > 0.0001) {
+                  const dist = Math.sqrt(d2);
+                  resolve(A, null, dx / dist, dy / dist, A.r - dist);
+                } else {
+                  const out = [A.x - k.l, k.r - A.x, A.y - k.t, k.b - A.y];
+                  const m = out.indexOf(Math.min(...out));
+                  const n = [[1, 0], [-1, 0], [0, 1], [0, -1]][m];
+                  resolve(A, null, n[0], n[1], out[m] + A.r);
+                }
+              }
+              if (hand.in && !held && !reduced) {
+                const hr = A.r * 0.55;
+                const dx = hand.x - A.x, dy = hand.y - A.y;
+                const dist = Math.hypot(dx, dy);
+                if (dist < A.r + hr && dist > 0.01) {
+                  resolve(A, null, dx / dist, dy / dist, A.r + hr - dist, [clamp(hand.vx, -2500, 2500), clamp(hand.vy, -2500, 2500)]);
+                }
+              }
+            }
+          }
+        };
+
+        let lastTop = host.getBoundingClientRect().top;
+        const jolt = () => {
+          const top = host.getBoundingClientRect().top;
+          const d = top - lastTop;
+          lastTop = top;
+          if (reduced || Math.abs(d) < 0.5) return;
+          const kick = clamp(Math.abs(d), 0, 60) * 18;
+          for (const b of bodies) {
+            if (b.gone >= 0 || b === held?.b) continue;
+            b.vy -= kick * (0.6 + Math.random() * 0.5);
+            b.vx += (Math.random() - 0.5) * kick * 0.4;
+            b.w += (Math.random() - 0.5) * kick * 0.01;
+          }
+        };
+
+        const render = (now) => {
+          const S = unit();
+          for (let i = bodies.length - 1; i >= 0; i--) {
+            const b = bodies[i];
+            const target = S * BODY * b.k;
+            b.r += (target - b.r) * 0.2;
+            let scale = 1;
+            let alpha = now >= b.born ? 1 : 0;
+            if (b.gone >= 0) {
+              const u = (now - b.gone) / 260;
+              scale = 1 + Math.sin(Math.min(1, u) * Math.PI) * 0.2 - Math.max(0, u - 0.5) * 1.6;
+              alpha = Math.max(0, 1 - u);
+              if (u >= 1) {
+                b.el.remove();
+                bodies.splice(i, 1);
+                continue;
+              }
+            }
+            const sz = (b.r / BODY) | 0;
+            b.el.style.width = `${sz}px`;
+            b.el.style.opacity = `${alpha}`;
+            b.el.style.transform = `translate3d(${(b.x - sz / 2).toFixed(1)}px, ${(b.y - sz / 2).toFixed(1)}px, 0) rotate(${b.a.toFixed(3)}rad) scale(${scale.toFixed(3)})`;
+          }
+          host.style.cursor = held ? 'grabbing' : hand.in && pick(hand.x, hand.y) ? 'grab' : '';
+        };
+
+        let visible = false;
+        let seeded = false;
+        let running = false;
+        let frame = 0;
+        let then = performance.now();
+        let spare = 0;
+        let quiet = performance.now() + 1500;
+
+        const tick = (now) => {
+          if (!visible || (reduced && now > quiet)) {
+            running = false;
+            return;
+          }
+          frame = requestAnimationFrame(tick);
+          const dt = Math.min(0.05, (now - then) / 1000);
+          then = now;
+          w = host.clientWidth;
+          h = host.clientHeight;
+          jolt();
+          const boxes = solids();
+          spare += dt;
+          while (spare >= STEP) {
+            step(STEP, boxes);
+            spare -= STEP;
+          }
+          render(now);
+        };
+
+        const wake = () => {
+          quiet = performance.now() + 1500;
+          if (running || !visible) return;
+          then = performance.now();
+          running = true;
+          frame = requestAnimationFrame(tick);
+        };
+
+        if ('IntersectionObserver' in window) {
+          const io = new IntersectionObserver(([e]) => {
+            visible = e.isIntersecting;
+            if (visible && !seeded) {
+              seeded = true;
+              w = host.clientWidth;
+              h = host.clientHeight;
+              seedPile();
+            }
+            wake();
+          }, { rootMargin: '80px' });
+          io.observe(host);
+        } else {
+          visible = true; seeded = true; seedPile(); wake();
+        }
+
+        host.addEventListener('pointermove', wake, { passive: true });
+        host.addEventListener('pointerdown', wake, { passive: true });
+        window.addEventListener('scroll', wake, { passive: true });
+        window.addEventListener('resize', wake);
+
+        // Toolbar buttons: Drop More burst + Reset Pile
+        document.getElementById('sticker-drop-btn')?.addEventListener('click', () => {
+          const now = performance.now();
+          const S = unit();
+          for (let i = 0; i < 6; i++) {
+            add(S * 0.6 + Math.random() * Math.max(40, w - S * 1.2), -S * 0.8 - i * S * 0.25, (Math.random() - 0.5) * 320, 260, now);
+          }
+          wake();
+        });
+
+        document.getElementById('sticker-reset-btn')?.addEventListener('click', () => {
+          const now = performance.now();
+          bodies.forEach((b) => (b.gone = now));
+          setTimeout(() => {
+            seedPile();
+            wake();
+          }, 280);
+          wake();
+        });
+      })();
+
+      // 9. Gentle scroll reveal (fails open gracefully if reduced motion or unsupported)
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const io = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        reveals.forEach((el) => io.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add('is-visible'));
+      }
+    })();
+  </script>
+</body>
+</html>
